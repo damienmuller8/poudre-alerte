@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Godille.ch</title>
+<meta name="description" content="What Godille.ch does with your data: nothing leaves your phone, except what it takes to look up a place and to receive the powder alert.">
+<link rel="icon" href="../../icone-192.png">
+<style>
+  :root { --bg: #f3eee6; --surface: #fffdf8; --ink: #12222e; --muted: #665f55; --line: #e0d9cc; --rouge: #da291c; --bleu: #2a63a6; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0e161c; --surface: #16222b; --ink: #e8eef2; --muted: #93a3af; --line: #2a3a45; --rouge: #ef4535; --bleu: #7fb0e8; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font: 700 32px/1.1 "Barlow Condensed", "Arial Narrow", Arial, sans-serif; text-transform: uppercase; margin: 0 0 8px;
+       border-bottom: 3px solid var(--rouge); padding-bottom: 12px; }
+  h2 { font: 700 21px/1.2 "Barlow Condensed", "Arial Narrow", Arial, sans-serif; text-transform: uppercase; margin: 32px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 20px; }
+  a { color: var(--bleu); }
+  .meta { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p class="meta"><a href="../" lang="fr" hreflang="fr">Français</a> · <a href="../de/" lang="de" hreflang="de">Deutsch</a> · <b>English</b></p>
+  <h1>Privacy</h1>
+  <p class="meta">Godille.ch, website and Android app · 23 December 2026</p>
+
+  <p>In short: no account, no advertising, no visitor tracking. Your settings and your location stay on your phone.</p>
+
+  <h2>What stays on your device</h2>
+  <ul>
+    <li><b>Your settings</b>: type of skiing, starting place, favourite resorts, what matters to you, filters of the Tour guide, appearance, date and time you accepted the warnings. They are kept in the browser or in the app, and never sent.</li>
+    <li><b>Your location</b>, if you tap “My location”: it is only used to work out driving times, on the phone, from a table of driving times that is loaded in full. It does not leave the device.</li>
+    <li><b>The notifications you received</b>, shown under the bell: kept on the phone, 30 at most, for 30 days.</li>
+  </ul>
+
+  <h2>What is sent, and to whom</h2>
+  <ul>
+    <li><b>Place search</b>: the text you type (a town, a postcode) is sent to swisstopo (Federal Office of Topography) to find the place.</li>
+    <li><b>Map</b>: the map images come from swisstopo (wmts.geo.admin.ch), and the relief used to draw the snow on the ground close up from Mapterhorn (tiles.mapterhorn.com). As with any web page, they see the IP address of the device.</li>
+    <li><b>Fonts</b>: they come from Google Fonts, which also sees the IP address of the device.</li>
+    <li><b>Powder alert in the Android app</b>: if you turn it on, the app subscribes with Firebase Cloud Messaging (Google) to topics such as “poudre-verbier” (your favourite resorts) or “poudre-toutes”. Google gives the app an installation identifier for this. Our server sends one message to each topic, without knowing who subscribes to it. Turning the alert off removes the subscriptions.</li>
+    <li><b>Hosting</b>: as with any website, the server that delivers the pages (Infomaniak, in Switzerland; GitHub Pages until the end of 2026) technically records the requests it receives, including the IP address. These logs are only used to keep the site running and are not analysed.</li>
+  </ul>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>No account, no sign-up.</li>
+    <li>No tracking cookies, no visitor statistics, no advertising.</li>
+    <li>No sale or sharing of data.</li>
+  </ul>
+
+  <h2>The data shown</h2>
+  <p>The forecasts, the avalanche danger, the measured snow and the open slopes come from public sources (MeteoSwiss, ECMWF through Open-Meteo, SLF, infosnow, swisstopo, OpenSkiData, Swiss Alpine Club, camptocamp.org). They are read by our server, not by your device. They are not about anyone.</p>
+
+  <h2>Your rights</h2>
+  <p>As nothing about you is kept outside your device, clearing the site data in the browser or uninstalling the app is enough to delete everything. If you have a question, write to the contact address shown on the app's page in Google Play.</p>
+
+  <p><a href="../../">‹ Back to Godille.ch</a></p>
+</main>
+</body>
+</html>

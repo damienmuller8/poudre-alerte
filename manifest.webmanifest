@@ -1,0 +1,29 @@
+{
+ "name": "Godille.ch",
+ "short_name": "Godille.ch",
+ "description": "Où skier en Suisse selon vos préférences, station par station, chaque matin.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#eef2f5",
+ "theme_color": "#12222e",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

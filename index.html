@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godille.ch</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f3eee6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e161c" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Godille.ch">
+<meta name="claude:search" content="Comparateur de stations de ski suisses selon la neige prévue. Dès l'ouverture, la page conseille une station et classe les autres avec un Score sur 100. Elle affiche aussi le danger d'avalanche du SLF, et la neige mesurée. Les préférences se règlent plus finement dans « Mes réglages ». Bulletin neige, alerte poudreuse, powder alert.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/index-tF5V29CJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D1Sl3ASp.css">
+</head>
+<body>
+
+<header class="wrap">
+  <div class="top"><p class="brand"><a href="./" id="accueil" aria-label="Godille.ch, retour à l'accueil"><svg class="mot" viewBox="0 0 4605 730" width="4.605em" height="0.73em" role="img" aria-label="Godille.ch" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M216 12L241 12L261 13L286 17L302 21L322 28L341 37L354 45L370 57L384 70L395 83L406 99L415 116L422 134L427 152L430 169L432 190L432 241L431 245L426 250L420 251L302 251L298 250L295 248L293 245L292 242L291 193L290 184L287 172L282 161L276 152L269 145L262 140L251 135L239 133L226 133L210 137L201 142L191 151L185 159L179 172L176 184L175 199L175 546L177 561L183 577L191 588L201 597L213 603L226 606L239 606L249 604L258 601L269 594L279 583L286 570L290 554L292 539L291 457L289 455L287 455L240 454L234 451L232 448L231 445L231 352L232 348L234 345L237 343L243 341L421 342L426 343L429 345L431 348L432 352L432 551L429 578L425 596L419 615L411 632L400 650L384 670L363 688L343 701L320 712L295 720L269 725L244 727L221 727L197 725L179 722L159 717L143 711L126 703L111 694L96 683L82 670L70 656L60 641L51 624L44 607L39 589L36 572L34 550L34 190L37 160L44 132L50 117L56 105L70 83L87 64L108 47L117 41L134 32L159 22L189 15ZM736 12L754 11L779 13L796 15L819 20L837 26L854 33L870 42L889 56L906 72L917 85L928 101L937 118L944 136L950 157L953 175L955 198L955 540L954 556L951 576L948 590L942 609L937 621L929 636L914 658L895 678L884 687L870 697L845 710L819 719L796 724L764 727L740 727L717 725L699 722L679 717L660 710L644 702L628 692L614 681L599 667L587 652L576 635L568 619L561 601L556 582L553 564L551 541L551 199L554 167L558 149L563 133L573 110L587 87L606 65L628 47L652 33L679 22L709 15ZM744 133L759 133L773 136L784 141L794 148L802 158L809 172L813 187L814 203L815 535L813 551L810 564L805 576L798 586L793 592L784 598L773 603L760 606L753 606L739 605L727 601L718 596L709 588L702 578L696 565L693 552L692 538L692 203L693 188L698 169L703 159L710 150L718 143L727 138L735 135ZM1092 20L1288 20L1320 23L1349 30L1369 37L1385 45L1401 55L1416 67L1430 80L1442 95L1454 114L1463 133L1467 144L1472 162L1475 180L1477 203L1477 526L1476 550L1474 567L1467 595L1460 613L1448 635L1435 653L1416 672L1401 684L1383 695L1361 705L1339 712L1325 715L1305 718L1288 719L1095 719L1089 718L1085 713L1084 707L1084 31L1086 24L1089 21ZM1227 141L1280 141L1294 144L1301 147L1309 152L1315 157L1323 168L1330 182L1335 204L1337 223L1337 516L1335 532L1333 542L1329 555L1325 564L1317 576L1308 585L1299 591L1289 595L1280 597L1229 598L1226 597L1225 595L1225 146L1225 143ZM1705 33L1713 44L1720 55L1728 67L1734 80L1739 93L1743 108L1744 124L1742 140L1738 154L1732 168L1725 181L1718 194L1710 205L1703 215L1696 225L1690 234L1686 242L1683 249L1682 254L1682 259L1682 263L1684 267L1687 273L1691 280L1697 289L1704 298L1712 308L1721 318L1730 330L1739 343L1746 357L1752 373L1756 390L1756 408L1752 425L1746 441L1739 456L1730 469L1721 481L1711 492L1703 503L1696 512L1690 520L1686 527L1684 532L1684 535L1684 537L1684 539L1686 542L1689 547L1694 554L1701 562L1710 572L1720 582L1730 593L1741 605L1750 619L1759 635L1766 653L1768 668L1768 677L1767 686L1764 694L1759 702L1753 709L1745 714L1737 718L1728 720L1719 720L1711 718L1702 715L1694 710L1688 704L1683 697L1679 689L1677 680L1677 674L1676 672L1674 667L1669 660L1662 651L1654 641L1645 631L1635 619L1625 607L1615 593L1607 577L1601 560L1599 541L1600 522L1605 504L1612 488L1621 474L1631 462L1640 450L1650 440L1658 430L1665 421L1671 414L1675 407L1677 403L1678 399L1678 396L1678 393L1676 388L1673 381L1668 373L1662 364L1654 354L1646 343L1637 331L1629 319L1622 305L1616 290L1612 274L1611 257L1613 241L1618 225L1624 211L1632 198L1640 187L1648 176L1656 166L1663 156L1669 147L1674 140L1677 133L1679 127L1680 122L1680 116L1679 111L1677 104L1673 96L1668 87L1662 77L1656 67L1653 62L1651 56L1651 50L1651 44L1653 39L1655 33L1659 29L1664 25L1669 22L1674 21L1680 20L1686 21L1692 22L1697 25L1702 29ZM1898 20L2020 20L2024 21L2027 23L2030 29L2031 593L2032 597L2036 598L2245 598L2251 600L2256 605L2258 611L2257 709L2256 713L2251 718L2245 719L1902 719L1896 718L1891 713L1890 707L1890 31L1892 24L1895 21ZM2374 20L2496 20L2500 21L2503 23L2506 29L2507 593L2508 597L2512 598L2721 598L2727 600L2732 605L2734 611L2733 709L2732 713L2727 718L2721 719L2378 719L2372 718L2367 713L2366 707L2366 31L2368 24L2371 21ZM2850 20L3196 19L3202 21L3207 26L3209 32L3208 129L3207 134L3202 139L3196 140L2987 141L2984 142L2983 146L2983 303L2984 307L2988 308L3109 309L3113 310L3117 313L3119 318L3120 321L3119 418L3118 423L3115 427L3110 429L3107 429L2987 430L2985 430L2983 432L2983 595L2985 598L2988 598L3196 598L3202 600L3207 605L3209 611L3208 709L3207 713L3202 718L3196 719L2854 719L2848 718L2843 713L2842 707L2842 31L2844 24L2847 21ZM3462 598L3461 593L3458 588L3453 585L3448 584L3340 584L3335 585L3330 588L3327 593L3326 598L3326 706L3327 711L3330 716L3335 719L3340 720L3448 720L3453 719L3458 716L3461 711L3462 706ZM3586 190L3589 160L3596 132L3602 117L3608 105L3622 83L3639 64L3660 47L3669 41L3686 32L3711 22L3741 15L3768 12L3793 12L3813 13L3838 17L3854 21L3874 28L3893 37L3906 45L3922 57L3936 70L3947 83L3958 99L3967 116L3974 134L3979 152L3982 169L3984 190L3984 241L3983 245L3978 250L3972 251L3854 251L3850 250L3847 248L3845 245L3844 242L3843 193L3842 184L3839 172L3834 161L3828 152L3821 145L3814 140L3803 135L3791 133L3778 133L3762 137L3753 142L3743 151L3737 159L3731 172L3728 184L3727 199L3727 540L3728 555L3731 567L3737 580L3743 588L3753 597L3762 602L3778 606L3791 606L3803 604L3814 599L3821 594L3828 587L3834 578L3839 567L3842 555L3843 546L3844 497L3845 494L3847 491L3850 489L3854 488L3972 488L3978 489L3983 494L3984 498L3984 549L3982 570L3979 587L3974 605L3967 623L3958 640L3947 656L3936 669L3922 682L3906 694L3893 702L3874 711L3854 718L3838 722L3813 726L3793 727L3768 727L3741 724L3711 717L3686 707L3669 698L3660 692L3639 675L3622 656L3608 634L3602 622L3596 607L3589 579L3586 549ZM4113 720L4254 720L4254 429L4370 429L4370 720L4511 720L4511 20L4370 20L4370 309L4254 309L4254 20L4113 20Z"/></svg><svg class="suisse" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="2" fill="#da291c"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg></a></p><p class="meta" id="maj"></p></div>
+  <button type="button" class="cloche" id="cloche" data-cloche aria-label="Notifications"><span class="ico" data-ico="cloche"></span><span class="badge" hidden></span></button>
+  <p class="demo" id="demo" hidden></p>
+</header>
+
+<main class="wrap">
+<section class="wrap" id="statique">
+<h1>Où skier en Suisse aujourd'hui</h1>
+<p>Godille.ch compare les stations de ski suisses selon la neige prévue, le ciel, le danger d'avalanche et votre trajet, et leur donne un Score sur 100 selon vos réglages. Avec JavaScript, la page conseille une station et classe les autres par leur Score. Ci-dessous, les stations par neige fraîche prévue d'ici demain soir.</p>
+<ol>
+<li><b>Ibergeregg</b> : 12 cm de neige fraîche d'ici demain soir</li>
+<li><b>Eggberge</b> : 11 cm de neige fraîche d'ici demain soir</li>
+<li><b>Stoos</b> : 11 cm de neige fraîche d'ici demain soir</li>
+<li><b>Hoch-Ybrig</b> : 10 cm de neige fraîche d'ici demain soir</li>
+<li><b>Rigi</b> : 9 cm de neige fraîche d'ici demain soir</li>
+<li><b>Klewenalp</b> : 9 cm de neige fraîche d'ici demain soir</li>
+<li><b>Gantrisch</b> : 8 cm de neige fraîche d'ici demain soir</li>
+<li><b>Biel-Kinzig</b> : 8 cm de neige fraîche d'ici demain soir</li>
+<li><b>Eriz</b> : 8 cm de neige fraîche d'ici demain soir</li>
+<li><b>Atzmännig</b> : 8 cm de neige fraîche d'ici demain soir</li>
+<li><b>Sörenberg</b> : 7 cm de neige fraîche d'ici demain soir</li>
+<li><b>Chäserrugg</b> : 7 cm de neige fraîche d'ici demain soir</li>
+<li><b>Engelberg</b> : 7 cm de neige fraîche d'ici demain soir</li>
+<li><b>Wolzenalp</b> : 7 cm de neige fraîche d'ici demain soir</li>
+<li><b>Beatenberg-Niederhorn</b> : 7 cm de neige fraîche d'ici demain soir</li>
+<li><b>Les Paccots</b> : 6 cm de neige fraîche d'ici demain soir</li>
+<li><b>Elm</b> : 6 cm de neige fraîche d'ici demain soir</li>
+<li><b>Wildhaus</b> : 6 cm de neige fraîche d'ici demain soir</li>
+<li><b>Bumbach</b> : 6 cm de neige fraîche d'ici demain soir</li>
+<li><b>Mörlialp</b> : 6 cm de neige fraîche d'ici demain soir</li>
+<li><b>Villars-Gryon</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Rochers-de-Naye</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Leysin</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Melchsee-Frutt</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Mürren</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Grindelwald</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Lac-Noir</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Andermatt</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Brunni (Engelberg)</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Ebenalp</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Sigriswil</b> : 5 cm de neige fraîche d'ici demain soir</li>
+<li><b>Champéry</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Les Mosses</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Ovronnaz</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Glacier 3000</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Torgon</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Les Diablerets</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Gstaad</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Lenk (Betelberg)</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Flumserberg</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Lauchernalp</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Rathvel</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>La Berra</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Axalp</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Sainte-Croix – Les Rasses</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Wengen</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Sattel-Hochstuckli</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Biberegg</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Appenzell</b> : 4 cm de neige fraîche d'ici demain soir</li>
+<li><b>Verbier</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Adelboden</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Elsigenalp</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Grimmialp</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Charmey</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>La Robella</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Pizol</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Evolène</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Meiringen-Hasliberg</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Klosters</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>La Forclaz</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Amden</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Grimentz-Zinal</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Tramelan</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Arosa</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>La Corbatière</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Aeschi</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>Kiental</b> : 3 cm de neige fraîche d'ici demain soir</li>
+<li><b>L&#x27;Abbaye</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Vichères</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Champex-Lac</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Loèche-les-Bains</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Saint-Luc–Chandolin</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Kandersteg</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Laax</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Lenzerheide</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Springenboden</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Bivio</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Davos</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Fideriser Heuberge</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Hochwang</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Les Bugnenets-Savagnières</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Pany</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Tschiertschen</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Brigels</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Degersheim</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Hohe Winde</b> : 2 cm de neige fraîche d'ici demain soir</li>
+<li><b>Moléson</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Anzère</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Les Marécottes</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Crans-Montana</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>La Fouly</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Les Pléiades</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Nendaz</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Jaun</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Vercorin</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Arolla</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Bürchen–Törbel</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Vaulion</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Feldis</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Unterbäch–Eischoll</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Grüsch-Danusa</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Sarn</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Brambrüesch</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Brunni-Alpthal</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Samnaun</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Airolo</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Bergün</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Corvatsch</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Diavolezza</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Savognin</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Tschappina</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Minschuns</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>St-Moritz</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Disentis</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Habkern</b> : 1 cm de neige fraîche d'ici demain soir</li>
+<li><b>Nara</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Carì</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Nax</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Avers</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Jeizinen</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>San Bernardino</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Grächen</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Marbachegg</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Belalp</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Splügen</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Wiriehorn</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Bosco Gurin</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Aletsch Arena</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Crêt-du-Puy</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Visperterminen</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Vals</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Bellwald</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Rothwald</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Zuoz</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Saas-Almagell</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Saas-Grund</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Scuol</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Zermatt</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Obersaxen</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Prato Leventina</b> : 0 cm de neige fraîche d'ici demain soir</li>
+<li><b>Saas-Fee</b> : 0 cm de neige fraîche d'ici demain soir</li>
+</ol>
+</section>
+
+  <section class="ecran" id="e-res" hidden>
+    <div id="tri"><div class="pills" id="choix" role="group" aria-label="Mes choix"><button type="button" class="pill" id="p-type" aria-haspopup="dialog"></button><button type="button" class="pill" id="p-jour" aria-haspopup="dialog"></button><button type="button" class="pill" id="p-depart"></button><button type="button" class="pill filtres" id="p-filtres" aria-haspopup="dialog"></button></div>
+      <ul class="puces" id="puces" aria-label="Filtres actifs" hidden></ul></div>
+    <div class="rando-hote" id="r-res" hidden></div>
+    <article class="conseil" id="c-carte" aria-live="polite">
+      <div class="scene">
+        <canvas id="c-ciel" aria-hidden="true"></canvas>
+        <div class="mb" aria-hidden="true"></div>
+        <div class="coin"><p class="sur">Notre conseil</p></div>
+        <button type="button" class="score" hidden></button>
+        <div class="panneau"><h1 class="fleche" tabindex="-1">Calcul en cours</h1></div>
+      </div>
+      <div class="corps"></div>
+    </article>
+    <div class="suite" id="suite">
+      <div class="favs" id="favs" hidden><h2>Mes favorites</h2><ol class="rows" id="fav-rows"></ol></div>
+      <h2>Les autres stations<button type="button" class="loupe" id="b-loupe" aria-label="Chercher une station" aria-expanded="false" aria-controls="b-cherche"><span class="ico" data-ico="loupe"></span></button></h2>
+      <p class="leg-ouv" id="leg-ouv" hidden></p>
+      <label class="cherche" id="b-cherche" hidden><span class="ico" data-ico="loupe"></span><input id="cherche" type="search" autocomplete="off" enterkeyhint="search" placeholder="Chercher une station" aria-label="Chercher une station" aria-controls="rows"></label>
+      <ol class="rows" id="rows"></ol>
+      <button type="button" class="plus-stations" id="b-plus" hidden></button>
+    </div>
+  </section>
+
+  <section class="ecran" id="e-st" hidden>
+    <div class="st-haut"><button type="button" class="retour"></button>
+      <button type="button" class="favori" id="s-fav" aria-pressed="false"><span class="ico" data-ico="etoile"></span><span id="s-fav-txt">Favorite</span></button></div>
+    <div class="rando-hote" id="r-st" hidden></div>
+    <article class="conseil" id="s-carte">
+      <div class="scene">
+        <canvas id="s-ciel" aria-hidden="true"></canvas>
+        <div class="mb" aria-hidden="true"></div>
+        <div class="coin"><p class="sur"></p></div>
+        <button type="button" class="score" hidden></button>
+        <div class="panneau"><h1 class="fleche" tabindex="-1"></h1></div>
+      </div>
+      <div class="corps"></div>
+    </article>
+  </section>
+
+  <section class="ecran" id="e-cmp" hidden>
+    <button type="button" class="retour"></button>
+    <h1 tabindex="-1">Comparer</h1>
+    <div id="cmp"></div>
+    <div class="choisir" id="cmp-choisir">
+      <label class="cherche"><span class="ico" data-ico="loupe"></span><input id="cmp-q" type="search" autocomplete="off" enterkeyhint="search" aria-controls="cmp-props"></label>
+      <ul class="propositions" id="cmp-props"></ul>
+    </div>
+  </section>
+
+  <section class="ecran" id="e-carte" hidden>
+    <h1 class="sr" tabindex="-1">Carte des stations</h1>
+  </section>
+
+  <section class="ecran" id="e-reg" hidden>
+    <button type="button" class="retour"></button>
+    <h1 tabindex="-1">Réglages</h1>
+    <div class="reglages">
+      <div class="carte-reg">
+        <details class="ligne-reg" id="depart-bloc"><summary><span class="ico" data-ico="repere"></span><span class="nom">Je pars de</span><span class="val" id="v-depart"></span></summary>
+          <div class="options" id="depart">
+            <button type="button" data-v="ici">Ma position</button>
+            <button type="button" data-v="lieu">Un autre lieu</button>
+          </div>
+          <p class="note" id="depart-note" hidden>Mise à jour à chaque ouverture. Elle reste sur votre téléphone.</p>
+          <div id="reg-lieu"><div id="lieu-bloc">
+            <div class="lieu"><input id="lieu" type="search" autocomplete="off" enterkeyhint="search" placeholder="Localité, NPA ou adresse" aria-label="Lieu de départ" aria-controls="propositions"></div>
+            <ul class="propositions" id="propositions" aria-label="Lieux trouvés"></ul></div></div></details>
+        <details class="ligne-reg"><summary><span class="ico" data-ico="cloche"></span><span class="nom">Alerte poudreuse</span><span class="val"></span></summary>
+          <div class="options" id="notif">
+            <button type="button" data-v="0">Désactivée</button>
+            <button type="button" data-v="10" data-court="Dès 10 cm">Dès 10 cm de neige fraîche</button>
+            <button type="button" data-v="20" data-court="Dès 20 cm">Dès 20 cm de neige fraîche</button>
+            <button type="button" data-v="30" data-court="Dès 30 cm">Dès 30 cm de neige fraîche</button>
+          </div>
+          <p class="note">Chaque jour, l'app regarde la neige prévue pour demain et vous prévient, vos stations favorites d'abord. Avec l'app installée sur Android ; l'heure varie.</p>
+          <p class="essai"><button type="button" class="lien-bouton" id="notif-essai">Recevoir une notification d'essai</button></p></details>
+        <details class="ligne-reg"><summary><span class="ico" data-ico="langue"></span><span class="nom">Langue</span><span class="val"></span></summary>
+          <div class="options" id="langue">
+            <button type="button" data-v="auto">Comme le téléphone</button>
+            <button type="button" data-v="fr" lang="fr">Français</button>
+            <button type="button" data-v="de" lang="de">Deutsch</button>
+            <button type="button" data-v="en" lang="en">English</button>
+          </div></details>
+        <details class="ligne-reg"><summary><span class="ico" data-ico="contraste"></span><span class="nom">Apparence</span><span class="val"></span></summary>
+          <div class="options" id="theme">
+            <button type="button" data-v="auto">Comme le téléphone</button>
+            <button type="button" data-v="light">Claire</button>
+            <button type="button" data-v="dark">Sombre</button>
+          </div></details>
+      </div>
+      <h2 class="reg-titre">À propos</h2>
+      <div class="carte-reg">
+        <a class="ligne-btn" href="responsabilite/"><span class="ico" data-ico="info"></span><span class="nom">Conditions et responsabilité</span></a>
+        <a class="ligne-btn" href="confidentialite/"><span class="ico" data-ico="cadenas"></span><span class="nom">Confidentialité</span></a>
+        <details class="ligne-reg" id="sources-bloc"><summary><span class="ico" data-ico="lien"></span><span class="nom">Sources des données</span></summary></details>
+      </div>
+    </div>
+  </section>
+
+  <p class="toast" id="msg" role="status"></p>
+</main>
+<div class="voile" id="av-voile" hidden></div>
+<section class="feuille" id="avert" role="alertdialog" aria-modal="true" aria-labelledby="av-titre" hidden>
+  <div id="av-pistes">
+    <h2 id="av-titre" tabindex="-1">Avant de skier</h2>
+    <p>Godille compare les stations d'après la neige et la météo. <b>Un conseil n'est pas une garantie de sécurité.</b></p>
+    <ul>
+      <li><b>Sur les pistes</b> : skiez seulement sur celles qui sont ouvertes et balisées, et suivez les consignes de la station.</li>
+      <li><b>Hors des pistes</b> : Godille ne conseille rien. Le danger d'avalanche s'évalue avec le bulletin du SLF, puis sur place.</li>
+      <li><b>Les données</b> peuvent être fausses ou en retard : vérifiez-les auprès de la station.</li>
+    </ul>
+  </div>
+  <div id="av-hors" hidden>
+  <h2 id="av-titre-hors" tabindex="-1">Hors des pistes, c'est vous qui décidez</h2>
+  <p>Godille classe les lieux d'après la neige et la météo. <b>Un lieu conseillé n'est pas un lieu sûr.</b></p>
+  <ul>
+    <li><b>Avant de partir</b> : lisez le bulletin d'avalanches du SLF et choisissez votre itinéraire.</li>
+    <li><b>Sur place</b> : évaluez de nouveau le danger, devant chaque pente. Au moindre doute, renoncez.</li>
+    <li><b>Avec vous</b> : DVA, pelle et sonde, et savoir s'en servir.</li>
+  </ul>
+  </div>
+  <p class="av-droit">Vous skiez à vos propres risques. Godille.ch exclut toute responsabilité en cas d'accident, dans toute la mesure permise par la loi. <a href="responsabilite/">Conditions complètes</a></p>
+  <button type="button" class="btn main large" id="av-ok">J'ai compris et j'accepte</button>
+  <button type="button" class="lien-bouton" id="av-non">Retour aux pistes</button>
+</section>
+<div class="voile" id="voile" hidden></div>
+<section class="feuille" id="feuille" role="dialog" aria-modal="true" aria-labelledby="fe-titre" hidden>
+  <div id="fe-q-type"><h2 id="fe-titre">Quel type de ski ?</h2>
+  <div class="fe-types" id="r-type"></div></div>
+  <div id="fe-q-jour"><h2 id="fe-titre-jour">Quel jour ?</h2>
+  <div class="fe-jours" id="r-jour"></div></div>
+  <div id="fe-q-filtres"><div class="fe-tete"><h2 id="fe-titre-filtres">Filtres</h2><button type="button" class="lien-bouton" id="filtres-effacer">Tout effacer</button></div>
+    <h3 class="reg-titre">Les stations</h3>
+    <div class="carte-reg" id="filtres-stations">
+        <details class="ligne-reg" id="magic-bloc"><summary><span class="ico" data-ico="ticket"></span><span class="nom">Magic Pass</span><span class="val"></span></summary>
+          <div class="options" id="magic-choix">
+            <button type="button" data-v="indif">Je ne l'ai pas</button>
+            <button type="button" data-v="prio" data-court="Ses stations d'abord">Je l'ai : ses stations d'abord</button>
+            <button type="button" data-v="seul" data-court="Seulement ses stations">Je l'ai : seulement ses stations</button>
+          </div></details>
+        <details class="ligne-reg" id="taille-bloc"><summary><span class="ico" data-ico="regle"></span><span class="nom">Taille du domaine</span><span class="val"></span></summary>
+          <div class="options" id="taille">
+            <button type="button" data-v="grande">Plutôt grand</button>
+            <button type="button" data-v="petite">Plutôt petit</button>
+            <button type="button" data-v="indif">Peu importe</button>
+          </div></details>
+        <details class="ligne-reg" id="enfants-bloc"><summary><span class="ico" data-ico="famille"></span><span class="nom">Avec des enfants</span><span class="val"></span></summary>
+          <div class="options" id="enfants">
+            <button type="button" data-v="0">Non</button>
+            <button type="button" data-v="1" data-court="Oui">Oui : baby-lift, pistes bleues, trajet court</button>
+          </div></details>
+    </div>
+    <div class="rando-hote" id="r-ski" hidden></div>
+    <h3 class="reg-titre">Ce qui compte pour moi</h3>
+    <div class="carte-reg" id="crits"></div>
+    <div class="rando-hote" id="r-poids" hidden></div></div>
+  <div id="fe-q-notifs"><div class="fe-tete"><h2 id="fe-titre-notifs">Notifications</h2><button type="button" class="lien-bouton" id="notifs-lu" hidden>Tout marquer comme lu</button></div>
+  <p class="notifs-vide" id="notifs-vide" hidden></p>
+  <p class="notifs-vide" id="notifs-activer" hidden><button type="button" class="btn small" id="notifs-regler">Activer l'alerte poudreuse</button></p>
+  <ul class="notifs" id="r-notifs"></ul></div>
+  <div id="fe-q-accueil">
+    <div id="acc-1"><h2 id="fe-titre-accueil" tabindex="-1">D'où partez-vous ?</h2>
+      <button type="button" class="btn main large" id="acc-ici"><span class="ico" data-ico="repere"></span>Ma position</button>
+      <div id="acc-lieu"></div>
+      <p class="acc-liens"><button type="button" class="lien-bouton" id="acc-tard">Plus tard</button><button type="button" class="lien-bouton" id="acc-non">Ne plus demander</button></p></div>
+    <div id="acc-2"><h2 id="fe-titre-acc-reg">Vos réglages</h2><div class="carte-reg" id="acc-reg"></div></div></div>
+  <div id="fe-q-couches"><h2 id="fe-titre-couches">Que montrer sur la carte ?</h2>
+    <div class="c-grille" id="couches-choix"></div>
+    <button type="button" class="c-option" id="c-fonds" role="switch" aria-checked="false">Pentes de plus de 30° et zones de tranquillité<i></i></button></div>
+  <div id="fe-q-infos"><h2 id="fe-titre-infos">Plus d'infos</h2></div>
+  <button type="button" class="btn main large" id="fe-ok">Voir le conseil</button>
+</section>
+<nav class="onglets" id="onglets" aria-label="Menu" hidden>
+  <button type="button" data-o="res"><span class="ico" data-ico="montagne"></span>Pistes</button>
+  <button type="button" data-o="carte"><span class="ico" data-ico="carte"></span>Carte</button>
+  <button type="button" data-o="reg"><span class="ico" data-ico="reglages"></span>Réglages</button>
+  <button type="button" class="cloche-nav" data-cloche aria-label="Notifications"><span class="ico" data-ico="cloche"></span><span class="badge" hidden></span></button>
+</nav>
+
+<div class="wrap" id="pied-place"><footer id="pied" hidden>
+  <p>Sources : <a href="https://www.meteosuisse.admin.ch/">MétéoSuisse</a>, <a href="https://www.ecmwf.int/">ECMWF</a>, <a href="https://open-meteo.com/">Open-Meteo</a>, <a href="https://www.slf.ch">SLF</a><span data-ouvertures>, <a href="https://infosnow.ch/">infosnow (APG|SGA)</a></span>, <a href="https://www.swisstopo.admin.ch/">swisstopo</a>, <a href="https://openskidata.org/">OpenSkiData</a>, © contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (<a href="https://www.openstreetmap.org/fixthemap">corriger la carte</a>), <a href="https://routing.openstreetmap.de/about.html">OSRM (FOSSGIS)</a>.</p>
+  <p>Avalanches : bulletin du matin, il ne remplace ni slf.ch ni l'évaluation sur le terrain.</p>
+  <p>Skiez seulement sur les pistes ouvertes et balisées. Vous skiez à vos propres risques. <a href="responsabilite/">Conditions</a></p>
+  <details class="plus"><summary><span class="ico mini" data-ico="info"></span>Plus d'infos</summary>
+    <p><span data-t="@forecast">Prévisions de MétéoSuisse pour cinq jours environ, puis du Centre européen ECMWF. Avalanches et neige mesurée : WSL Institut pour l'étude de la neige et des avalanches SLF.</span> <span data-ouvertures data-t="@openings">Pistes ouvertes : infosnow.ch (APG|SGA), lues chaque matin sur la page de chaque station qu'infosnow tient à jour ; le lien « infosnow » y mène. Pour quelques autres, elles sont lues chaque matin sur le site de la station, avec le lien « Site de la station ». Pour le reste, </span><span data-sans-ouvertures>Ouverture des domaines : non lue ici ; </span><span data-t="@sources">« Probablement ouvert » et les mentions semblables sont une estimation de Godille.ch d'après la saison, le vent prévu et la neige mesurée, et « Vérifie l'ouverture » mène au site de la station. Webcams et plan des pistes : pages des stations, sinon OpenSkiMap. Recherche du lieu de départ et localités : swisstopo. Kilomètres de pistes, haut du domaine, pied des remontées et baby-lifts, et altitude et taille des petites stations : OpenSkiData / OpenSkiMap.org, © contributeurs OpenStreetMap (ODbL), Skimap.org, Who's On First, © Mapterhorn. Terrain hors-piste (freeride) : mesuré par Godille.ch autour des remontées (OpenSkiData) sur le relief de swisstopo (swissALTI3D, par © Mapterhorn) la forêt de swisstopo (swissTLM3D) et les rochers et éboulis de la carte au 1:25 000 de swisstopo (VECTOR25) : faces raides hors de la forêt, qui comptent par beau temps, et forêt raide, qui compte quand c'est couvert ou qu'il neige ; la neige au sol qu'il leur faut dépend du terrain (plus sur les rochers qu'en pré), d'après les mesures du SLF et de MétéoSuisse. Le Score, l'affluence et les bouchons sont nos estimations.</span></p>
+    <p data-t="@install">Installer l'app : sur iPhone, Partager puis « Sur l'écran d'accueil » ; sur Android, menu ⋮ puis « Installer et créer un raccourci ».</p>
+    <p><a href="responsabilite/">Conditions et responsabilité</a> : Godille.ch compare des stations, il ne garantit ni les données ni la sécurité.</p>
+    <p><a href="confidentialite/">Confidentialité</a> : pas de compte, pas de publicité, vos réglages et votre position restent sur votre téléphone.</p>
+  </details>
+</footer></div>
+<style id="mb-css">.mb{position:absolute;z-index:1;right:8px;bottom:2px;width:29%;max-width:124px;pointer-events:none;transform-origin:52% 100%}.mb svg{display:block;width:100%;height:auto;overflow:visible}.mb g,.mb circle{transform-box:view-box}.conseil.vide .mb{display:none}.mb :is(#m-auto,#m-baton,#m-bulle,#m-derriere,#m-devant,#m-face,#m-face-solaires,#m-ferme,#m-flocon-nez,#m-fondue,#m-fourchette,#m-gouttes,#m-klaxon,#m-panneau,#m-skis-pieds,#m-solaires,#m-soupir){display:none}.mb-soleil :is(#m-solaires){display:inline}.mb-couvert :is(#m-soupir){display:inline}.mb-neige :is(#m-flocon-nez){display:inline}.mb-pluie :is(#m-gouttes){display:inline}.mb-fondue :is(#m-fondue,#m-fourchette){display:inline}.mb-bouchon :is(#m-devant,#m-derriere,#m-auto,#m-klaxon,#m-soupir,#m-bulle){display:inline}.mb-avalanche :is(#m-panneau){display:inline}.mb-ferme :is(#m-ferme,#m-soupir){display:inline}.mb-ski :is(#m-skis-pieds,#m-baton){display:inline}.mb-monte :is(#m-skis-pieds,#m-baton){display:inline}.mb-face :is(#m-face){display:inline}.mb-c-soleil :is(#m-solaires,#m-face-solaires){display:inline}:is(.mb-ski,.mb-monte) :is(#m-skis,.ombre-sol),.mb-monte #m-gerbe,.mb-face :is(.tout,.ombre-sol){display:none}.mb-ski #m-gerbe circle{--x:70px;--y:-70px;animation:gerbe .7s ease-out infinite}.mb-ski #m-gerbe circle:nth-child(2){--x:110px;--y:-110px;animation-delay:-.1s}.mb-ski #m-gerbe circle:nth-child(3){--x:130px;--y:-40px;animation-delay:-.2s}.mb-ski #m-gerbe circle:nth-child(4){--x:60px;--y:-140px;animation-delay:-.3s}.mb-ski #m-gerbe circle:nth-child(5){--x:160px;--y:-90px;animation-delay:-.45s}@keyframes mb-part{from{opacity:1}}:is(#m-panneau,#m-ferme,#m-fondue){animation:parait .45s ease-out}.mb-fondue #m-skis{opacity:0;animation:mb-part .35s ease-out}.mb .ombre-sol{transform-box:fill-box;transform-origin:50% 50%}.mb-joie .ombre-sol{animation:ombre 1.5s infinite}.mb-bouchon .ombre-sol{display:none}.mb-vent .ombre-sol{animation:lutte-ombre 3.6s ease-in-out infinite}@keyframes lutte-ombre{0%,100%{translate:0 0}40%{translate:26px 0}55%{translate:34px 0}70%{translate:10px 0}}.mb-fondue #m-fil{transform-box:fill-box;transform-origin:50% 0}.mb-fondue #m-vapeur circle{animation:vapeur 2.4s ease-out infinite}.mb-fondue #m-vapeur circle:nth-child(2){animation-delay:-.8s}.mb-fondue #m-vapeur circle:nth-child(3){animation-delay:-1.6s}#m-tete{transform-origin:640px 1000px}#m-patte-pres{transform-origin:720px 1262px}#m-patte-loin{transform-origin:608px 1262px}#m-queue{transform-origin:778px 1275px}#m-skis{transform-origin:600px 1010px}#m-bras{transform-origin:660px 1140px}#m-fourchette{transform-origin:660px 1140px}#m-baton{transform-origin:660px 1140px}.mb-mb .tout{transform-origin:650px 1572px}#m-veste{transform-origin:650px 1262px}#m-losange{transform-origin:-140px 810px}#m-planche{transform-origin:-150px 870px}#m-bulle{transform-origin:330px 690px}#m-bulle-tremble{transform-origin:80px 360px}#m-corne-arriere{transform-origin:640px 1000px}#m-corne-avant{transform-origin:640px 1000px}#m-oreille{transform-origin:640px 1000px}#m-yeux{transform-origin:640px 1000px}#m-paupiere{transform-origin:640px 1000px}#m-barbiche{transform-origin:640px 1000px}#m-solaires{transform-origin:640px 1000px}#m-flocon-nez{transform-origin:640px 1000px}#m-oreille-r{transform-origin:707px 807px}#m-yeux-r{transform-origin:510px 800px}#m-barbiche-r{transform-origin:345px 1085px}#m-face-tete{transform-origin:650px 960px}#m-face-jambes{transform-origin:650px 1480px}#m-gerbe-g{transform-origin:470px 1556px}#m-gerbe-d{transform-origin:830px 1556px}#m-face-batons{transform-origin:650px 1180px}
+@keyframes respire{to{translate:0 -7px}}
+@keyframes oreille{0%,80%,100%{rotate:0deg}85%{rotate:-18deg}90%{rotate:5deg}95%{rotate:-11deg}}
+@keyframes oreille-vent{from{rotate:8deg}to{rotate:20deg}}
+@keyframes oreille-saut{0%,10%,84%,100%{rotate:0deg}45%{rotate:-26deg}90%{rotate:14deg}}
+@keyframes cligne{0%,92%,100%{transform:translateY(-185px)}95%,97%{transform:translateY(0px)}}
+@keyframes plisse{from{transform:translateY(-89px)}to{transform:translateY(-107px)}}
+@keyframes barbe{from{rotate:-8deg}to{rotate:10deg}}
+@keyframes barbe-vent{from{rotate:-30deg}to{rotate:-48deg}}
+@keyframes queue{0%,60%,100%{rotate:0deg}70%,90%{rotate:-20deg}80%{rotate:12deg}}
+@keyframes queue-vite{from{rotate:-18deg}to{rotate:14deg}}
+@keyframes coup-doeil{0%,10%,36%,46%,66%,100%{translate:0 0}16%,30%{translate:34px -6px}50%,62%{translate:10px -30px}}
+@keyframes tete-leve{0%,46%,66%,100%{rotate:0deg}50%,62%{rotate:7deg}}
+@keyframes ajuste{0%,74%,90%,100%{rotate:0deg;translate:0 0}80%{rotate:-4deg;translate:0 -16px}85%{rotate:2deg;translate:0 -4px}}
+@keyframes poids{0%,100%{rotate:0deg}50%{rotate:1.6deg}}
+@keyframes pas{0%,100%{rotate:16deg;translate:0 0;animation-timing-function:linear}50%{rotate:-16deg;translate:0 0;animation-timing-function:ease-in}60%{rotate:-11deg;translate:0 -16px;animation-timing-function:linear}75%{rotate:2deg;translate:0 -26px;animation-timing-function:linear}90%{rotate:13deg;translate:0 -12px;animation-timing-function:ease-out}}
+@keyframes rebond{to{translate:0 -6px}}
+@keyframes balance{from{rotate:-2deg}to{rotate:2deg}}
+@keyframes hoche{from{rotate:-1.5deg}to{rotate:2.5deg}}
+@keyframes penche{from{rotate:-1deg}to{rotate:1deg}}
+@keyframes oreille-pas{from{rotate:-9deg}to{rotate:9deg}}
+@keyframes regard-pas{0%,55%,80%,100%{translate:0 0}60%,75%{translate:30px -4px}}
+@keyframes leve{0%,10%,84%,100%{rotate:0deg}22%,60%{rotate:12deg}66%{rotate:-5deg}70%{rotate:6deg}74%{rotate:-5deg}78%{rotate:5deg}}
+@keyframes regarde{0%,10%,62%,100%{translate:0 0}22%,40%{translate:10px -34px}46%,60%{translate:-2px -6px}}
+@keyframes flocon-nez{0%,36%{opacity:0;translate:60px -420px}46%,64%{opacity:1;translate:0 0}70%,100%{opacity:0;translate:-150px 60px}}
+@keyframes cligne2{0%,44%,52%,62%,100%{transform:translateY(-185px)}48%,66%,74%{transform:translateY(0px)}70%{transform:translateY(-111px)}}
+@keyframes oreille-ebroue{0%,62%,84%,100%{rotate:0deg}66%,74%{rotate:-20deg}70%,78%{rotate:14deg}}
+@keyframes barbe-ebroue{0%,62%,84%,100%{rotate:0deg}66%,74%{rotate:22deg}70%,78%{rotate:-22deg}}
+@keyframes queue-fin{0%,82%,100%{rotate:0deg}86%,94%{rotate:-20deg}90%,98%{rotate:12deg}}
+@keyframes saute{0%,100%{translate:0 0;scale:1 1}10%{translate:0 0;scale:1.07 .88;animation-timing-function:ease-out}45%{translate:0 -170px;scale:.96 1.05;rotate:-5deg;animation-timing-function:ease-in}80%{translate:0 0;scale:1 1;rotate:0deg}88%{translate:0 0;scale:1.08 .88}}
+@keyframes ecart-pres{0%,12%,80%,100%{rotate:0deg}45%{rotate:-20deg}}
+@keyframes ecart-loin{0%,12%,80%,100%{rotate:0deg}45%{rotate:22deg}}
+@keyframes brandit{0%,12%,84%,100%{rotate:0deg;translate:0 0}45%{rotate:9deg;translate:0 -46px}}
+@keyframes yeux-saut{0%,12%,84%,100%{translate:0 0}45%{translate:8px -30px}}
+@keyframes queue-saut{0%,12%,84%,100%{rotate:0deg}45%{rotate:-30deg}90%{rotate:16deg}}
+@keyframes barbe-saut{0%,12%,84%,100%{rotate:0deg}45%{rotate:24deg}90%{rotate:-16deg}}
+@keyframes ombre{0%,10%,80%,100%{scale:1;opacity:.16}45%{scale:.5;opacity:.07}}
+@keyframes nuage{0%,78%{scale:.2;opacity:0}82%{opacity:.95}100%{scale:1.5;opacity:0;translate:var(--x) -30px}}
+@keyframes lutte{0%,100%{rotate:-4deg;translate:0 0}40%{rotate:-7deg;translate:26px 0}55%{rotate:-2deg;translate:34px 0}70%{rotate:-6deg;translate:10px 0}}
+@keyframes grelotte{from{translate:-3px 0}to{translate:3px 0}}
+@keyframes tete-basse{from{rotate:-5deg}to{rotate:-2deg}}
+@keyframes skis-vent{from{rotate:-2deg}to{rotate:4deg}}
+@keyframes pas-vent{0%,30%,100%{rotate:0deg}45%{rotate:-12deg}60%{rotate:4deg}}
+@keyframes godille{from{rotate:-9deg;translate:0 5px}to{rotate:-6deg;translate:0 -3px}}
+@keyframes plie-haut{from{translate:0 26px}to{translate:0 12px}}
+@keyframes plie-patte{from{scale:1 .9}to{scale:1 .95}}
+@keyframes baton{from{rotate:-7deg}to{rotate:-2deg}}
+@keyframes gerbe{0%{translate:0 0;scale:.3;opacity:0}15%{opacity:1}100%{translate:var(--x) var(--y);scale:1.3;opacity:0}}
+@keyframes tete-ski{from{rotate:-2deg}to{rotate:2deg}}
+@keyframes regard-ski{0%,60%,100%{translate:0 0}70%,90%{translate:6px -22px}}
+@keyframes pas-glisse{0%,100%{rotate:12deg;animation-timing-function:linear}50%{rotate:-12deg;animation-timing-function:ease-in-out}}
+@keyframes monte{from{rotate:-7deg}to{rotate:-5deg}}
+@keyframes pousse{from{rotate:-10deg}to{rotate:8deg}}
+@keyframes face-plie{0%,50%,100%{translate:0 0}25%,75%{translate:0 48px}}
+@keyframes face-jambes{0%,50%,100%{scale:1 1}25%,75%{scale:1 .86}}
+@keyframes face-tete{0%,50%,100%{rotate:0deg}25%{rotate:8deg}75%{rotate:-8deg}}
+@keyframes face-batons{0%,50%,100%{scale:1 1}25%,75%{scale:1.08 .97}}
+@keyframes face-gerbe-d{0%,6%{opacity:0;scale:.3;translate:0 0}24%{opacity:1;scale:1.1;translate:20px -14px}46%,100%{opacity:0;scale:1.7;translate:90px -70px}}
+@keyframes face-gerbe-g{0%,56%{opacity:0;scale:.3;translate:0 0}74%{opacity:1;scale:1.1;translate:-20px -14px}96%,100%{opacity:0;scale:1.7;translate:-90px -70px}}
+@keyframes face-vire{0%,50%,100%{rotate:0deg;translate:0 0}25%{rotate:-13deg;translate:13% 0}75%{rotate:13deg;translate:-13% 0}}
+@keyframes trempe{0%,8%,74%,100%{rotate:0deg}30%{rotate:-30deg}36%{rotate:-27deg}42%{rotate:-31deg}48%{rotate:-28deg}54%{rotate:-30deg}}
+@keyframes pain{0%,30%{opacity:0}32%,82%{opacity:1}84%,100%{opacity:0}}
+@keyframes fil{0%,54%{opacity:0;scale:1 .05}56%{opacity:1;scale:1 .2}66%{opacity:1;scale:1 1}72%{opacity:1;scale:.5 1}74%,100%{opacity:0;scale:.2 .1}}
+@keyframes tete-fondue{0%,6%,100%{rotate:0deg}30%,54%{rotate:-6deg}74%{rotate:0deg}84%,92%{rotate:4deg}}
+@keyframes regard-fondue{0%,8%,74%,100%{translate:0 0}30%,54%{translate:-2px 10px}64%{translate:6px -10px}}
+@keyframes regal{0%,82%,100%{transform:translateY(-185px)}85%,97%{transform:translateY(0px)}}
+@keyframes queue-regal{0%,82%,100%{rotate:0deg}85%,93%{rotate:-22deg}89%,97%{rotate:14deg}}
+@keyframes vapeur{from{translate:0 0;opacity:.7}to{translate:14px -150px;opacity:0}}
+@keyframes parait{from{opacity:0}}
+@keyframes solaires{0%,44%,62%,100%{translate:0 0}49%,57%{translate:14px -98px}}
+@keyframes tete-soleil{0%,8%,42%,64%,94%,100%{rotate:0deg}18%,36%{rotate:8deg}72%,88%{rotate:8deg}}
+@keyframes ebloui{0%,46%,60%,100%{transform:translateY(-185px)}50%,57%{transform:translateY(-78px)}}
+@keyframes soupir-haut{0%,30%,100%{translate:0 0}45%{translate:0 -10px}60%,86%{translate:0 10px}}
+@keyframes tete-soupir{0%,10%,100%{rotate:0deg}20%,42%{rotate:10deg}60%,86%{rotate:-7deg}}
+@keyframes regard-ciel{0%,10%,50%,100%{translate:0 0}20%,42%{translate:10px -32px}}
+@keyframes mi-clos{0%,52%,96%,100%{transform:translateY(-185px)}60%,88%{transform:translateY(-92px)}}
+@keyframes oreille-basse{0%,52%,96%,100%{rotate:0deg}60%,88%{rotate:26deg}}
+@keyframes souffle{0%,58%{opacity:0;translate:0 0;scale:.4}63%{opacity:.9}86%,100%{opacity:0;translate:-120px -6px;scale:1.7}}
+@keyframes tete-pluie{from{rotate:-7deg}to{rotate:-4deg}}
+@keyframes oreille-tombe{from{rotate:26deg}to{rotate:36deg}}
+@keyframes goutte{from{translate:0 0;opacity:1}to{translate:0 300px;opacity:0}}
+@keyframes frisson{0%,68%,92%,100%{translate:0 0}72%,80%,88%{translate:-6px 0}76%,84%{translate:6px 0}}
+@keyframes avance{0%{translate:0 0}18%,100%{translate:90px 0}}
+@keyframes devant{0%,18%,100%{translate:0 0}8%{translate:-80px 0}}
+@keyframes derriere{0%,26%,100%{translate:0 0}14%{translate:80px 0}}
+@keyframes tourne-roue{0%{rotate:0deg}18%,100%{rotate:-170deg}}
+@keyframes pique{0%,14%,26%,100%{rotate:0deg}19%{rotate:-1.2deg}}
+@keyframes stop{0%,8%{opacity:.25}10%,100%{opacity:1}}
+@keyframes cahot{0%,18%,60%,74%,100%{translate:0 0}6%,12%{translate:0 -7px}9%{translate:0 0}63%,69%{translate:-5px 0}66%,72%{translate:5px 0}}
+@keyframes tapote{0%,24%,58%,100%{rotate:0deg}28%,36%,44%,52%{rotate:-8deg}32%,40%,48%{rotate:0deg}}
+@keyframes roule{0%,22%,56%,100%{translate:0 0}30%{translate:18px -30px}40%{translate:46px -14px}50%{translate:20px 2px}}
+@keyframes tete-bouchon{0%,56%,100%{rotate:0deg}62%,72%{rotate:-5deg}80%,94%{rotate:7deg}}
+@keyframes tut{0%,60%,74%,100%{opacity:0}62%,66%,70%{opacity:1}64%,68%{opacity:.15}}
+@keyframes souffle2{0%,78%{opacity:0;translate:0 0;scale:.4}82%{opacity:.9}98%,100%{opacity:0;translate:-120px -40px;scale:1.7}}
+@keyframes gaz{from{translate:0 0;opacity:.75;scale:.5}to{translate:70px -80px;opacity:0;scale:1.8}}
+@keyframes rale{0%,52%{opacity:0;scale:.2}57%{opacity:1;scale:1.1}60%,92%{opacity:1;scale:1}97%,100%{opacity:0;scale:.5}}
+@keyframes tremble{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes alerte{from{scale:1}to{scale:1.08}}
+@keyframes non{0%,20%,74%,100%{rotate:0deg}30%,54%{rotate:-4deg}42%,66%{rotate:4deg}}
+@keyframes recule{0%,16%,100%{rotate:0deg}36%,78%{rotate:3deg}}
+@keyframes regard-pente{0%,68%,100%{translate:-4px 2px}76%,92%{translate:34px -26px}}
+@keyframes oreille-peur{0%,18%,96%,100%{rotate:0deg}26%,90%{rotate:20deg}}
+@keyframes grands-yeux{0%,18%,96%,100%{scale:1 1}26%,90%{scale:1.08 1.1}}
+@keyframes grince{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes coup-pied{0%,88%,100%{rotate:0deg}93%{rotate:24deg}}
+.mb-variable #m-corne-arriere{animation:respire 3.2s ease-in-out infinite alternate,tete-leve 9s ease-in-out infinite}
+.mb-variable #m-corne-avant{animation:respire 3.2s ease-in-out infinite alternate,tete-leve 9s ease-in-out infinite}
+.mb-variable #m-tete{animation:respire 3.2s ease-in-out infinite alternate,tete-leve 9s ease-in-out infinite}
+.mb-variable #m-oreille{animation:respire 3.2s ease-in-out infinite alternate,tete-leve 9s ease-in-out infinite}
+.mb-variable #m-yeux{animation:respire 3.2s ease-in-out infinite alternate,tete-leve 9s ease-in-out infinite}
+.mb-variable #m-paupiere{animation:respire 3.2s ease-in-out infinite alternate,tete-leve 9s ease-in-out infinite}
+.mb-variable #m-barbiche{animation:respire 3.2s ease-in-out infinite alternate,tete-leve 9s ease-in-out infinite}
+.mb-variable #m-solaires{animation:respire 3.2s ease-in-out infinite alternate,tete-leve 9s ease-in-out infinite}
+.mb-variable #m-queue{animation:respire 3.2s ease-in-out infinite alternate,queue 2.4s ease-in-out infinite}
+.mb-variable #m-veste{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-variable #m-manche{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-variable #m-edelweiss{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-variable #m-oreille-r{animation:oreille 4.5s infinite}
+.mb-variable #m-paupiere-r{animation:cligne 3.8s infinite}
+.mb-variable #m-pupilles{animation:coup-doeil 9s ease-in-out infinite}
+.mb-variable #m-skis{animation:ajuste 9s ease-in-out infinite}
+.mb-variable #m-bras{animation:ajuste 9s ease-in-out infinite}
+.mb-variable .tout{animation:poids 6s ease-in-out infinite}
+.mb-marche #m-patte-pres{animation:pas 0.8s infinite}
+.mb-marche #m-patte-loin{animation:pas 0.8s -0.4s infinite}
+.mb-marche #m-corne-arriere{animation:rebond 0.2s ease-in-out infinite alternate,hoche 0.4s ease-in-out -.08s infinite alternate}
+.mb-marche #m-corne-avant{animation:rebond 0.2s ease-in-out infinite alternate,hoche 0.4s ease-in-out -.08s infinite alternate}
+.mb-marche #m-tete{animation:rebond 0.2s ease-in-out infinite alternate,hoche 0.4s ease-in-out -.08s infinite alternate}
+.mb-marche #m-oreille{animation:rebond 0.2s ease-in-out infinite alternate,hoche 0.4s ease-in-out -.08s infinite alternate}
+.mb-marche #m-yeux{animation:rebond 0.2s ease-in-out infinite alternate,hoche 0.4s ease-in-out -.08s infinite alternate}
+.mb-marche #m-paupiere{animation:rebond 0.2s ease-in-out infinite alternate,hoche 0.4s ease-in-out -.08s infinite alternate}
+.mb-marche #m-barbiche{animation:rebond 0.2s ease-in-out infinite alternate,hoche 0.4s ease-in-out -.08s infinite alternate}
+.mb-marche #m-solaires{animation:rebond 0.2s ease-in-out infinite alternate,hoche 0.4s ease-in-out -.08s infinite alternate}
+.mb-marche #m-queue{animation:rebond 0.2s ease-in-out infinite alternate,queue-vite 0.4s ease-in-out -.1s infinite alternate}
+.mb-marche #m-veste{animation:rebond 0.2s ease-in-out infinite alternate}
+.mb-marche #m-manche{animation:rebond 0.2s ease-in-out infinite alternate}
+.mb-marche #m-edelweiss{animation:rebond 0.2s ease-in-out infinite alternate}
+.mb-marche #m-skis{animation:rebond 0.2s ease-in-out infinite alternate,balance 0.4s ease-in-out -.12s infinite alternate}
+.mb-marche #m-bras{animation:rebond 0.2s ease-in-out infinite alternate}
+.mb-marche #m-oreille-r{animation:oreille-pas 0.4s ease-in-out -.1s infinite alternate}
+.mb-marche #m-barbiche-r{animation:barbe 0.4s ease-in-out -.15s infinite alternate}
+.mb-marche #m-paupiere-r{animation:cligne 4.2s infinite}
+.mb-marche #m-pupilles{animation:regard-pas 6s ease-in-out infinite}
+.mb-marche .tout{animation:penche 0.4s ease-in-out infinite alternate}
+.mb-neige #m-corne-arriere{animation:respire 3.2s ease-in-out infinite alternate,leve 8s ease-in-out infinite}
+.mb-neige #m-corne-avant{animation:respire 3.2s ease-in-out infinite alternate,leve 8s ease-in-out infinite}
+.mb-neige #m-tete{animation:respire 3.2s ease-in-out infinite alternate,leve 8s ease-in-out infinite}
+.mb-neige #m-oreille{animation:respire 3.2s ease-in-out infinite alternate,leve 8s ease-in-out infinite}
+.mb-neige #m-yeux{animation:respire 3.2s ease-in-out infinite alternate,leve 8s ease-in-out infinite}
+.mb-neige #m-paupiere{animation:respire 3.2s ease-in-out infinite alternate,leve 8s ease-in-out infinite}
+.mb-neige #m-barbiche{animation:respire 3.2s ease-in-out infinite alternate,leve 8s ease-in-out infinite}
+.mb-neige #m-solaires{animation:respire 3.2s ease-in-out infinite alternate,leve 8s ease-in-out infinite}
+.mb-neige #m-queue{animation:respire 3.2s ease-in-out infinite alternate,queue-fin 8s infinite}
+.mb-neige #m-veste{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-neige #m-manche{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-neige #m-edelweiss{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-neige #m-skis{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-neige #m-bras{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-neige #m-flocon-nez{animation:leve 8s ease-in-out infinite,flocon-nez 8s ease-in infinite}
+.mb-neige #m-pupilles{animation:regarde 8s ease-in-out infinite}
+.mb-neige #m-paupiere-r{animation:cligne2 8s infinite}
+.mb-neige #m-oreille-r{animation:oreille-ebroue 8s infinite}
+.mb-neige #m-barbiche-r{animation:barbe-ebroue 8s infinite}
+.mb-joie .tout{animation:saute 1.5s infinite}
+.mb-joie #m-patte-pres{animation:ecart-pres 1.5s infinite}
+.mb-joie #m-patte-loin{animation:ecart-loin 1.5s infinite}
+.mb-joie #m-skis{animation:brandit 1.5s infinite}
+.mb-joie #m-bras{animation:brandit 1.5s infinite}
+.mb-joie #m-oreille-r{animation:oreille-saut 1.5s infinite}
+.mb-joie #m-pupilles{animation:yeux-saut 1.5s infinite}
+.mb-joie #m-queue{animation:queue-saut 1.5s infinite}
+.mb-joie #m-barbiche-r{animation:barbe-saut 1.5s infinite}
+.mb-vent .tout{animation:lutte 3.6s ease-in-out infinite}
+.mb-vent #m-corne-arriere{animation:grelotte .11s linear infinite alternate,tete-basse 1.2s ease-in-out infinite alternate}
+.mb-vent #m-corne-avant{animation:grelotte .11s linear infinite alternate,tete-basse 1.2s ease-in-out infinite alternate}
+.mb-vent #m-tete{animation:grelotte .11s linear infinite alternate,tete-basse 1.2s ease-in-out infinite alternate}
+.mb-vent #m-oreille{animation:grelotte .11s linear infinite alternate,tete-basse 1.2s ease-in-out infinite alternate}
+.mb-vent #m-yeux{animation:grelotte .11s linear infinite alternate,tete-basse 1.2s ease-in-out infinite alternate}
+.mb-vent #m-paupiere{animation:grelotte .11s linear infinite alternate,tete-basse 1.2s ease-in-out infinite alternate}
+.mb-vent #m-barbiche{animation:grelotte .11s linear infinite alternate,tete-basse 1.2s ease-in-out infinite alternate}
+.mb-vent #m-solaires{animation:grelotte .11s linear infinite alternate,tete-basse 1.2s ease-in-out infinite alternate}
+.mb-vent #m-queue{animation:grelotte .11s linear infinite alternate,queue-vite .2s ease-in-out infinite alternate}
+.mb-vent #m-veste{animation:grelotte .11s linear infinite alternate}
+.mb-vent #m-manche{animation:grelotte .11s linear infinite alternate}
+.mb-vent #m-edelweiss{animation:grelotte .11s linear infinite alternate}
+.mb-vent #m-skis{animation:grelotte .11s linear infinite alternate,skis-vent .9s ease-in-out infinite alternate}
+.mb-vent #m-bras{animation:grelotte .11s linear infinite alternate}
+.mb-vent #m-paupiere-r{animation:plisse .6s ease-in-out infinite alternate}
+.mb-vent #m-oreille-r{animation:oreille-vent .22s ease-in-out infinite alternate}
+.mb-vent #m-barbiche-r{animation:barbe-vent .3s ease-in-out infinite alternate}
+.mb-vent #m-patte-pres{animation:pas-vent 3.6s ease-in-out infinite}
+.mb-vent #m-patte-loin{animation:pas-vent 3.6s ease-in-out -.5s infinite}
+.mb-ski .tout{animation:godille 1.1s ease-in-out infinite alternate}
+.mb-ski #m-corne-arriere{animation:plie-haut 1.1s ease-in-out infinite alternate,tete-ski 1.1s ease-in-out infinite alternate-reverse}
+.mb-ski #m-corne-avant{animation:plie-haut 1.1s ease-in-out infinite alternate,tete-ski 1.1s ease-in-out infinite alternate-reverse}
+.mb-ski #m-tete{animation:plie-haut 1.1s ease-in-out infinite alternate,tete-ski 1.1s ease-in-out infinite alternate-reverse}
+.mb-ski #m-oreille{animation:plie-haut 1.1s ease-in-out infinite alternate,tete-ski 1.1s ease-in-out infinite alternate-reverse}
+.mb-ski #m-yeux{animation:plie-haut 1.1s ease-in-out infinite alternate,tete-ski 1.1s ease-in-out infinite alternate-reverse}
+.mb-ski #m-paupiere{animation:plie-haut 1.1s ease-in-out infinite alternate,tete-ski 1.1s ease-in-out infinite alternate-reverse}
+.mb-ski #m-barbiche{animation:plie-haut 1.1s ease-in-out infinite alternate,tete-ski 1.1s ease-in-out infinite alternate-reverse}
+.mb-ski #m-solaires{animation:plie-haut 1.1s ease-in-out infinite alternate,tete-ski 1.1s ease-in-out infinite alternate-reverse}
+.mb-ski #m-queue{animation:plie-haut 1.1s ease-in-out infinite alternate,queue-vite .2s ease-in-out infinite alternate}
+.mb-ski #m-veste{animation:plie-haut 1.1s ease-in-out infinite alternate}
+.mb-ski #m-manche{animation:plie-haut 1.1s ease-in-out infinite alternate}
+.mb-ski #m-edelweiss{animation:plie-haut 1.1s ease-in-out infinite alternate}
+.mb-ski #m-bras{animation:plie-haut 1.1s ease-in-out infinite alternate,baton 1.1s ease-in-out infinite alternate}
+.mb-ski #m-baton{animation:plie-haut 1.1s ease-in-out infinite alternate,baton 1.1s ease-in-out infinite alternate}
+.mb-ski #m-oreille-r{animation:oreille-vent .2s ease-in-out infinite alternate}
+.mb-ski #m-barbiche-r{animation:barbe-vent .25s ease-in-out infinite alternate}
+.mb-ski #m-paupiere-r{animation:cligne 5s infinite}
+.mb-ski #m-pupilles{animation:regard-ski 5.6s infinite}
+.mb-monte #m-patte-pres{animation:pas-glisse 1.2s infinite}
+.mb-monte #m-patte-loin{animation:pas-glisse 1.2s -.6s infinite}
+.mb-monte .tout{animation:monte .6s ease-in-out infinite alternate}
+.mb-monte #m-corne-arriere{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-corne-avant{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-tete{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-oreille{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-yeux{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-paupiere{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-barbiche{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-solaires{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-queue{animation:rebond .6s ease-in-out infinite alternate,queue-vite .6s ease-in-out infinite alternate}
+.mb-monte #m-veste{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-manche{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-edelweiss{animation:rebond .6s ease-in-out infinite alternate}
+.mb-monte #m-bras{animation:rebond .6s ease-in-out infinite alternate,pousse .6s ease-in-out infinite alternate}
+.mb-monte #m-baton{animation:rebond .6s ease-in-out infinite alternate,pousse .6s ease-in-out infinite alternate}
+.mb-monte #m-paupiere-r{animation:cligne 4.2s infinite}
+.mb-face #m-face-haut{animation:face-plie 1.5s ease-in-out infinite}
+.mb-face #m-face-jambes{animation:face-jambes 1.5s ease-in-out infinite}
+.mb-face #m-face-tete{animation:face-tete 1.5s ease-in-out infinite}
+.mb-face #m-face-batons{animation:face-batons 1.5s ease-in-out infinite}
+.mb-face #m-gerbe-d{animation:face-gerbe-d 1.5s ease-in-out infinite}
+.mb-face #m-gerbe-g{animation:face-gerbe-g 1.5s ease-in-out infinite}
+#m-paupiere-r{transform:translateY(-185px)}
+.mb-ski :is(#m-patte-pres,#m-patte-loin){transform-origin:650px 1566px;animation:plie-patte 1.1s ease-in-out infinite alternate}
+.mb-fondue #m-fourchette{animation:parait .45s ease-out,trempe 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-bras{animation:trempe 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-pain{animation:pain 6.5s infinite}
+.mb-fondue #m-fil{animation:fil 6.5s infinite}
+.mb-fondue #m-corne-arriere{animation:tete-fondue 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-corne-avant{animation:tete-fondue 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-tete{animation:tete-fondue 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-oreille{animation:tete-fondue 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-yeux{animation:tete-fondue 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-paupiere{animation:tete-fondue 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-barbiche{animation:tete-fondue 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-solaires{animation:tete-fondue 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-pupilles{animation:regard-fondue 6.5s ease-in-out infinite}
+.mb-fondue #m-paupiere-r{animation:regal 6.5s infinite}
+.mb-fondue #m-oreille-r{animation:oreille 6.5s infinite}
+.mb-fondue #m-queue{animation:queue-regal 6.5s ease-in-out infinite,respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-veste{animation:respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-manche{animation:respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-edelweiss{animation:respire 3.25s ease-in-out infinite alternate}
+.mb-fondue #m-skis{animation:respire 3.25s ease-in-out infinite alternate}
+.mb-soleil #m-corne-arriere{animation:respire 3.2s ease-in-out infinite alternate,tete-soleil 7s ease-in-out infinite}
+.mb-soleil #m-corne-avant{animation:respire 3.2s ease-in-out infinite alternate,tete-soleil 7s ease-in-out infinite}
+.mb-soleil #m-tete{animation:respire 3.2s ease-in-out infinite alternate,tete-soleil 7s ease-in-out infinite}
+.mb-soleil #m-oreille{animation:respire 3.2s ease-in-out infinite alternate,tete-soleil 7s ease-in-out infinite}
+.mb-soleil #m-yeux{animation:respire 3.2s ease-in-out infinite alternate,tete-soleil 7s ease-in-out infinite}
+.mb-soleil #m-paupiere{animation:respire 3.2s ease-in-out infinite alternate,tete-soleil 7s ease-in-out infinite}
+.mb-soleil #m-barbiche{animation:respire 3.2s ease-in-out infinite alternate,tete-soleil 7s ease-in-out infinite}
+.mb-soleil #m-solaires{animation:respire 3.2s ease-in-out infinite alternate,tete-soleil 7s ease-in-out infinite,solaires 7s ease-in-out infinite}
+.mb-soleil #m-queue{animation:respire 3.2s ease-in-out infinite alternate,queue-vite .35s ease-in-out infinite alternate}
+.mb-soleil #m-veste{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-soleil #m-manche{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-soleil #m-edelweiss{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-soleil #m-skis{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-soleil #m-bras{animation:respire 3.2s ease-in-out infinite alternate}
+.mb-soleil #m-paupiere-r{animation:ebloui 7s infinite}
+.mb-soleil #m-oreille-r{animation:oreille 4.5s infinite}
+.mb-soleil .tout{animation:poids 5s ease-in-out infinite}
+.mb-couvert #m-corne-arriere{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-couvert #m-corne-avant{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-couvert #m-tete{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-couvert #m-oreille{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-couvert #m-yeux{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-couvert #m-paupiere{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-couvert #m-barbiche{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-couvert #m-solaires{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-couvert #m-queue{animation:soupir-haut 6s ease-in-out infinite}
+.mb-couvert #m-veste{animation:soupir-haut 6s ease-in-out infinite}
+.mb-couvert #m-manche{animation:soupir-haut 6s ease-in-out infinite}
+.mb-couvert #m-edelweiss{animation:soupir-haut 6s ease-in-out infinite}
+.mb-couvert #m-skis{animation:soupir-haut 6s ease-in-out infinite}
+.mb-couvert #m-bras{animation:soupir-haut 6s ease-in-out infinite}
+.mb-couvert #m-pupilles{animation:regard-ciel 6s ease-in-out infinite}
+.mb-couvert #m-paupiere-r{animation:mi-clos 6s infinite}
+.mb-couvert #m-oreille-r{animation:oreille-basse 6s ease-in-out infinite}
+.mb-couvert #m-soupir{animation:souffle 6s ease-out infinite}
+.mb-pluie #m-corne-arriere{animation:respire 2.4s ease-in-out infinite alternate,tete-pluie 1.6s ease-in-out infinite alternate}
+.mb-pluie #m-corne-avant{animation:respire 2.4s ease-in-out infinite alternate,tete-pluie 1.6s ease-in-out infinite alternate}
+.mb-pluie #m-tete{animation:respire 2.4s ease-in-out infinite alternate,tete-pluie 1.6s ease-in-out infinite alternate}
+.mb-pluie #m-oreille{animation:respire 2.4s ease-in-out infinite alternate,tete-pluie 1.6s ease-in-out infinite alternate}
+.mb-pluie #m-yeux{animation:respire 2.4s ease-in-out infinite alternate,tete-pluie 1.6s ease-in-out infinite alternate}
+.mb-pluie #m-paupiere{animation:respire 2.4s ease-in-out infinite alternate,tete-pluie 1.6s ease-in-out infinite alternate}
+.mb-pluie #m-barbiche{animation:respire 2.4s ease-in-out infinite alternate,tete-pluie 1.6s ease-in-out infinite alternate}
+.mb-pluie #m-solaires{animation:respire 2.4s ease-in-out infinite alternate,tete-pluie 1.6s ease-in-out infinite alternate}
+.mb-pluie #m-queue{animation:respire 2.4s ease-in-out infinite alternate}
+.mb-pluie #m-veste{animation:respire 2.4s ease-in-out infinite alternate}
+.mb-pluie #m-manche{animation:respire 2.4s ease-in-out infinite alternate}
+.mb-pluie #m-edelweiss{animation:respire 2.4s ease-in-out infinite alternate}
+.mb-pluie #m-skis{animation:respire 2.4s ease-in-out infinite alternate}
+.mb-pluie #m-bras{animation:respire 2.4s ease-in-out infinite alternate}
+.mb-pluie #m-oreille-r{animation:oreille-tombe .9s ease-in-out infinite alternate}
+.mb-pluie #m-paupiere-r{animation:plisse .8s ease-in-out infinite alternate}
+.mb-pluie #m-barbiche-r{animation:barbe 1.6s ease-in-out infinite alternate}
+.mb-pluie .tout{animation:frisson 5s infinite}
+.mb-pluie #m-gouttes circle{animation:goutte 1.3s ease-in infinite}.mb-pluie #m-gouttes circle:nth-child(2){animation-delay:-0.4s}.mb-pluie #m-gouttes circle:nth-child(3){animation-delay:-0.8s}.mb-pluie #m-gouttes circle:nth-child(4){animation-delay:-1.1s}
+.mb-bouchon .tout{animation:cahot 6s infinite}
+.mb-bouchon #m-devant{animation:devant 6s ease-in-out infinite}
+.mb-bouchon #m-derriere{animation:derriere 6s ease-in-out infinite}
+.mb-bouchon #m-bras{animation:tapote 6s infinite}
+.mb-bouchon #m-pupilles{animation:roule 6s ease-in-out infinite}
+.mb-bouchon #m-corne-arriere{animation:tete-bouchon 6s ease-in-out infinite}
+.mb-bouchon #m-corne-avant{animation:tete-bouchon 6s ease-in-out infinite}
+.mb-bouchon #m-tete{animation:tete-bouchon 6s ease-in-out infinite}
+.mb-bouchon #m-oreille{animation:tete-bouchon 6s ease-in-out infinite}
+.mb-bouchon #m-yeux{animation:tete-bouchon 6s ease-in-out infinite}
+.mb-bouchon #m-paupiere{animation:tete-bouchon 6s ease-in-out infinite}
+.mb-bouchon #m-barbiche{animation:tete-bouchon 6s ease-in-out infinite}
+.mb-bouchon #m-solaires{animation:tete-bouchon 6s ease-in-out infinite}
+.mb-bouchon #m-klaxon{animation:tut 6s infinite}
+.mb-bouchon #m-bulle{animation:rale 6s ease-out infinite}
+.mb-bouchon #m-bulle-tremble{animation:tremble .14s linear infinite alternate}
+.mb-bouchon #m-soupir{animation:souffle2 6s ease-out infinite}
+.mb-bouchon #m-oreille-r{animation:oreille 3s infinite}
+.mb-bouchon #m-paupiere-r{animation:cligne 3.1s infinite}
+.mb-bouchon :is(#m-patte-pres,#m-patte-loin){display:none}
+.mb-bouchon .roue{transform-box:fill-box;transform-origin:50% 50%;animation:tourne-roue 6s ease-in-out infinite}.mb-bouchon #m-auto{transform-origin:600px 1450px;animation:pique 6s ease-in-out infinite}.mb-bouchon .stop{animation:stop 6s infinite}.mb-bouchon #m-gaz circle{transform-box:fill-box;transform-origin:50% 50%;animation:gaz 1.5s ease-out infinite}.mb-bouchon #m-gaz circle:nth-child(2){animation-delay:-.5s}.mb-bouchon #m-gaz circle:nth-child(3){animation-delay:-1s}
+.mb-avalanche #m-losange{animation:alerte .9s ease-in-out infinite alternate}
+.mb-avalanche #m-corne-arriere{animation:non 6s ease-in-out infinite,respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-corne-avant{animation:non 6s ease-in-out infinite,respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-tete{animation:non 6s ease-in-out infinite,respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-oreille{animation:non 6s ease-in-out infinite,respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-yeux{animation:non 6s ease-in-out infinite,respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-paupiere{animation:non 6s ease-in-out infinite,respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-barbiche{animation:non 6s ease-in-out infinite,respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-solaires{animation:non 6s ease-in-out infinite,respire 3s ease-in-out infinite alternate}
+.mb-avalanche .tout{animation:recule 6s ease-in-out infinite}
+.mb-avalanche #m-pupilles{animation:regard-pente 6s ease-in-out infinite}
+.mb-avalanche #m-oreille-r{animation:oreille-peur 6s ease-in-out infinite}
+.mb-avalanche #m-yeux-r{animation:grands-yeux 6s ease-in-out infinite}
+.mb-avalanche #m-queue{animation:respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-veste{animation:respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-manche{animation:respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-edelweiss{animation:respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-skis{animation:respire 3s ease-in-out infinite alternate}
+.mb-avalanche #m-bras{animation:respire 3s ease-in-out infinite alternate}
+.mb-ferme #m-corne-arriere{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-ferme #m-corne-avant{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-ferme #m-tete{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-ferme #m-oreille{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-ferme #m-yeux{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-ferme #m-paupiere{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-ferme #m-barbiche{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-ferme #m-solaires{animation:soupir-haut 6s ease-in-out infinite,tete-soupir 6s ease-in-out infinite}
+.mb-ferme #m-queue{animation:soupir-haut 6s ease-in-out infinite}
+.mb-ferme #m-veste{animation:soupir-haut 6s ease-in-out infinite}
+.mb-ferme #m-manche{animation:soupir-haut 6s ease-in-out infinite}
+.mb-ferme #m-edelweiss{animation:soupir-haut 6s ease-in-out infinite}
+.mb-ferme #m-skis{animation:soupir-haut 6s ease-in-out infinite}
+.mb-ferme #m-bras{animation:soupir-haut 6s ease-in-out infinite}
+.mb-ferme #m-pupilles{animation:regard-ciel 6s ease-in-out infinite}
+.mb-ferme #m-paupiere-r{animation:mi-clos 6s infinite}
+.mb-ferme #m-oreille-r{animation:oreille-basse 6s ease-in-out infinite}
+.mb-ferme #m-soupir{animation:souffle 6s ease-out infinite}
+.mb-ferme #m-planche{animation:grince 2.4s ease-in-out infinite alternate}
+.mb-ferme #m-patte-loin{animation:coup-pied 6s ease-in-out infinite}</style>
+<template id="mb-t"><svg xmlns="http://www.w3.org/2000/svg" viewBox="77 156 1108 1422">
+<ellipse class="ombre-sol" cx="655" cy="1568" rx="175" ry="15" fill="#12222e" opacity=".16"/><g id="m-panneau" stroke="none"><rect x="-151" y="920" width="22" height="660" fill="#12222e"/><g id="m-losange"><path d="M-140 670L0 810L-140 950L-280 810Z" fill="#f2c200" stroke="#12222e" stroke-width="14" stroke-linejoin="round"/><rect x="-153" y="740" width="26" height="90" rx="8" fill="#12222e"/><circle cx="-140" cy="872" r="16" fill="#12222e"/></g></g><g id="m-ferme" stroke="none"><rect x="-290" y="840" width="20" height="740" fill="#12222e"/><rect x="-30" y="840" width="20" height="740" fill="#12222e"/><g id="m-planche"><rect x="-320" y="870" width="340" height="110" rx="10" fill="#da291c"/><text x="-150" y="952" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="78" fill="#fff">FERMÉ</text></g></g><g class="tout" fill="none" stroke="#12222e" stroke-linecap="round" stroke-linejoin="round">
+<g id="m-corne-arriere">
+<clipPath id="m-z1"><path d="M554 769C554 751 554 733 555 716C555 706 557 696 557 686C557 683 555 680 554 677C552 668 552 657 553 648C555 632 560 625 567 612C569 608 566 601 567 596C567 590 568 584 570 578C572 567 577 556 584 548C586 546 589 545 590 543C590 542 589 536 589 534C590 525 593 516 597 508C601 500 607 491 615 484C616 484 619 482 619 480C621 476 621 470 623 466C628 453 637 440 648 432C651 430 654 429 656 427C658 425 659 419 661 416C664 409 670 402 676 396C681 391 687 386 694 382C696 382 701 380 703 379C704 378 709 366 720 357C730 348 741 345 753 340C754 340 770 324 776 320C785 315 795 310 806 309C808 308 810 309 812 308C814 308 817 304 818 302C825 297 833 293 841 290C851 287 875 284 876 284C882 281 887 277 892 275C917 266 935 270 959 266C972 264 984 262 997 261C998 261 1010 260 1010 260C1015 265 997 267 995 268C975 273 956 279 936 286C887 306 840 332 801 368C689 470 670 610 702 751Z"/></clipPath><path d="M554 769C554 751 554 733 555 716C555 706 557 696 557 686C557 683 555 680 554 677C552 668 552 657 553 648C555 632 560 625 567 612C569 608 566 601 567 596C567 590 568 584 570 578C572 567 577 556 584 548C586 546 589 545 590 543C590 542 589 536 589 534C590 525 593 516 597 508C601 500 607 491 615 484C616 484 619 482 619 480C621 476 621 470 623 466C628 453 637 440 648 432C651 430 654 429 656 427C658 425 659 419 661 416C664 409 670 402 676 396C681 391 687 386 694 382C696 382 701 380 703 379C704 378 709 366 720 357C730 348 741 345 753 340C754 340 770 324 776 320C785 315 795 310 806 309C808 308 810 309 812 308C814 308 817 304 818 302C825 297 833 293 841 290C851 287 875 284 876 284C882 281 887 277 892 275C917 266 935 270 959 266C972 264 984 262 997 261C998 261 1010 260 1010 260C1015 265 997 267 995 268C975 273 956 279 936 286C887 306 840 332 801 368C689 470 670 610 702 751Z" fill="#9d9681" stroke="#9d9681" stroke-width="9"/><g clip-path="url(#m-z1)"><path d="M554 769C554 751 554 733 555 716C555 706 557 696 557 686C557 683 555 680 554 677C552 668 552 657 553 648C555 632 560 625 567 612C569 608 566 601 567 596C567 590 568 584 570 578C572 567 577 556 584 548C586 546 589 545 590 543C590 542 589 536 589 534C590 525 593 516 597 508C601 500 607 491 615 484C616 484 619 482 619 480C621 476 621 470 623 466C628 453 637 440 648 432C651 430 654 429 656 427C658 425 659 419 661 416C664 409 670 402 676 396C681 391 687 386 694 382C696 382 701 380 703 379C704 378 709 366 720 357C730 348 741 345 753 340C754 340 770 324 776 320C785 315 795 310 806 309C808 308 810 309 812 308C814 308 817 304 818 302C825 297 833 293 841 290C851 287 875 284 876 284C882 281 887 277 892 275C917 266 935 270 959 266C972 264 984 262 997 261C998 261 1010 260 1010 260C1015 265 997 267 995 268C975 273 956 279 936 286C887 306 840 332 801 368C689 470 670 610 702 751Z" fill="#c4b798" stroke="#c4b798" stroke-width="9" transform="translate(-20 -7)"/></g>
+<path d="M567 612C583 613 594 609 613 613C623 615 633 620 643 622" stroke="#868373" stroke-width="5"/>
+<path d="M590 543C603 546 613 544 629 549C638 552 645 558 654 561" stroke="#868373" stroke-width="5"/>
+<path d="M619 480C627 483 635 483 643 486C657 491 662 499 673 505" stroke="#868373" stroke-width="5"/>
+<path d="M656 427C666 432 674 431 684 440C690 444 693 450 698 454" stroke="#868373" stroke-width="5"/>
+<path d="M703 379C707 383 714 383 718 387C727 393 727 400 733 407" stroke="#868373" stroke-width="5"/>
+<path d="M753 340C758 345 764 345 769 353C772 357 772 362 774 367" stroke="#868373" stroke-width="5"/>
+<path d="M812 308C814 311 819 312 821 315C826 320 822 324 825 330" stroke="#868373" stroke-width="5"/>
+<path d="M876 284C879 287 884 286 885 292C885 294 882 297 883 300" stroke="#868373" stroke-width="5"/>
+</g>
+<g id="m-corne-avant">
+<clipPath id="m-z2"><path d="M444 729C442 711 441 692 441 673C441 663 442 653 442 643C441 639 439 636 438 633C435 623 435 613 436 603C437 587 442 578 448 564C450 560 447 552 446 548C446 541 447 535 448 529C451 517 455 506 461 496C463 494 465 493 466 491C467 489 465 483 465 481C466 472 468 463 472 454C474 448 478 441 482 436C484 432 491 427 492 423C494 419 493 413 495 408C499 394 507 381 518 371C520 369 524 367 526 365C528 363 528 357 530 354C533 346 538 339 544 332C549 326 554 321 561 316C563 315 568 314 570 312C571 311 570 308 571 307C575 300 580 294 585 288C595 279 606 274 617 268C618 268 634 250 640 246C648 240 658 235 669 232C671 232 673 232 675 231C677 230 680 226 681 225C688 219 696 214 704 211C713 206 737 202 739 202C744 199 748 194 754 192C778 181 797 184 821 179C834 176 846 174 859 172C860 172 872 170 872 170C873 171 873 173 872 174C872 175 870 174 869 175C862 177 855 179 848 181C830 186 813 192 796 200C744 222 696 252 657 293C546 406 533 562 566 711Z"/></clipPath><path d="M444 729C442 711 441 692 441 673C441 663 442 653 442 643C441 639 439 636 438 633C435 623 435 613 436 603C437 587 442 578 448 564C450 560 447 552 446 548C446 541 447 535 448 529C451 517 455 506 461 496C463 494 465 493 466 491C467 489 465 483 465 481C466 472 468 463 472 454C474 448 478 441 482 436C484 432 491 427 492 423C494 419 493 413 495 408C499 394 507 381 518 371C520 369 524 367 526 365C528 363 528 357 530 354C533 346 538 339 544 332C549 326 554 321 561 316C563 315 568 314 570 312C571 311 570 308 571 307C575 300 580 294 585 288C595 279 606 274 617 268C618 268 634 250 640 246C648 240 658 235 669 232C671 232 673 232 675 231C677 230 680 226 681 225C688 219 696 214 704 211C713 206 737 202 739 202C744 199 748 194 754 192C778 181 797 184 821 179C834 176 846 174 859 172C860 172 872 170 872 170C873 171 873 173 872 174C872 175 870 174 869 175C862 177 855 179 848 181C830 186 813 192 796 200C744 222 696 252 657 293C546 406 533 562 566 711Z" fill="#b0a68c" stroke="#b0a68c" stroke-width="9"/><g clip-path="url(#m-z2)"><path d="M444 729C442 711 441 692 441 673C441 663 442 653 442 643C441 639 439 636 438 633C435 623 435 613 436 603C437 587 442 578 448 564C450 560 447 552 446 548C446 541 447 535 448 529C451 517 455 506 461 496C463 494 465 493 466 491C467 489 465 483 465 481C466 472 468 463 472 454C474 448 478 441 482 436C484 432 491 427 492 423C494 419 493 413 495 408C499 394 507 381 518 371C520 369 524 367 526 365C528 363 528 357 530 354C533 346 538 339 544 332C549 326 554 321 561 316C563 315 568 314 570 312C571 311 570 308 571 307C575 300 580 294 585 288C595 279 606 274 617 268C618 268 634 250 640 246C648 240 658 235 669 232C671 232 673 232 675 231C677 230 680 226 681 225C688 219 696 214 704 211C713 206 737 202 739 202C744 199 748 194 754 192C778 181 797 184 821 179C834 176 846 174 859 172C860 172 872 170 872 170C873 171 873 173 872 174C872 175 870 174 869 175C862 177 855 179 848 181C830 186 813 192 796 200C744 222 696 252 657 293C546 406 533 562 566 711Z" fill="#dccba6" stroke="#dccba6" stroke-width="9" transform="translate(-20 -7)"/></g>
+<path d="M448 564C456 564 465 562 474 562C491 562 498 568 512 570" stroke="#95907c" stroke-width="5"/>
+<path d="M466 491C478 493 486 489 500 494C507 496 514 501 521 503" stroke="#95907c" stroke-width="5"/>
+<path d="M492 423C502 427 510 424 522 430C528 433 532 438 538 441" stroke="#95907c" stroke-width="5"/>
+<path d="M526 365C531 368 538 367 543 370C554 374 555 381 563 386" stroke="#95907c" stroke-width="5"/>
+<path d="M570 312C576 316 582 315 589 322C592 325 593 331 597 334" stroke="#95907c" stroke-width="5"/>
+<path d="M617 268C621 271 626 271 629 274C635 278 633 284 637 290" stroke="#95907c" stroke-width="5"/>
+<path d="M675 231C679 235 684 233 686 239C687 242 686 246 687 249" stroke="#95907c" stroke-width="5"/>
+<path d="M739 202C741 204 746 202 747 208C747 210 744 213 745 215" stroke="#95907c" stroke-width="5"/>
+</g>
+<g id="m-skis-pieds" stroke="none"><path fill="#b82218" d="M356 1536Q362 1562 404 1564H869Q880 1572 869 1580H394Q348 1576 342 1540Z"/><path fill="#da291c" d="M392 1540Q398 1566 440 1568H905Q916 1576 905 1584H430Q384 1580 378 1544Z"/><rect x="520" y="1560" width="290" height="9" fill="#12222e"/><path fill="#f2c200" d="M524 1562V1548L536 1538H556L564 1548V1562Z"/><path fill="#f2c200" d="M758 1562V1544L768 1532H790L802 1542V1562Z"/><path fill="#12222e" d="M792 1536L816 1518L824 1526L802 1546Z"/><g id="m-gerbe" fill="#fff"><circle cx="850" cy="1560" r="16"/><circle cx="880" cy="1548" r="11"/><circle cx="905" cy="1565" r="13"/><circle cx="870" cy="1530" r="8"/><circle cx="925" cy="1545" r="7"/></g></g><g id="m-queue">
+<path d="M776 1262C786 1255 806 1239 819 1247C830 1253 822 1261 819 1269C817 1274 821 1280 819 1285C815 1298 791 1299 780 1300Z" fill="#b98958" stroke="#b98958" stroke-width="9"/>
+</g>
+<g id="m-patte-loin">
+<path d="M552 1235C551 1262 546 1299 550 1325C553 1349 559 1379 567 1401C573 1419 582 1436 586 1454C590 1470 592 1487 593 1504C593 1510 591 1520 596 1525C601 1529 611 1528 618 1528C622 1528 629 1528 633 1524C636 1520 640 1467 642 1457C645 1431 655 1407 659 1381C662 1360 666 1340 668 1319C669 1291 668 1263 668 1235Z" fill="#9e7951" stroke="#9e7951" stroke-width="9"/>
+<path d="M590 1526C606 1526 622 1526 638 1526C638 1526 640 1533 641 1535C646 1548 645 1552 640 1564C640 1565 639 1564 638 1564C633 1564 627 1564 622 1564C602 1565 582 1564 562 1563C562 1563 562 1554 564 1551C569 1541 582 1533 590 1526Z" fill="#3b3431" stroke="#3b3431" stroke-width="9"/>
+</g>
+<g id="m-patte-pres">
+<clipPath id="m-z3"><path d="M660 1235C661 1263 661 1291 664 1319C667 1340 673 1361 677 1382C682 1405 694 1427 698 1451C700 1467 702 1484 702 1501C701 1508 699 1519 704 1524C709 1530 720 1528 727 1528C732 1528 738 1528 742 1524C747 1520 745 1510 745 1503C745 1487 747 1470 749 1453C753 1430 765 1408 770 1384C774 1363 780 1341 781 1319C783 1291 781 1263 780 1235Z"/></clipPath><path d="M660 1235C661 1263 661 1291 664 1319C667 1340 673 1361 677 1382C682 1405 694 1427 698 1451C700 1467 702 1484 702 1501C701 1508 699 1519 704 1524C709 1530 720 1528 727 1528C732 1528 738 1528 742 1524C747 1520 745 1510 745 1503C745 1487 747 1470 749 1453C753 1430 765 1408 770 1384C774 1363 780 1341 781 1319C783 1291 781 1263 780 1235Z" fill="#94724f" stroke="#94724f" stroke-width="9"/><g clip-path="url(#m-z3)"><path d="M660 1235C661 1263 661 1291 664 1319C667 1340 673 1361 677 1382C682 1405 694 1427 698 1451C700 1467 702 1484 702 1501C701 1508 699 1519 704 1524C709 1530 720 1528 727 1528C732 1528 738 1528 742 1524C747 1520 745 1510 745 1503C745 1487 747 1470 749 1453C753 1430 765 1408 770 1384C774 1363 780 1341 781 1319C783 1291 781 1263 780 1235Z" fill="#b98958" stroke="#b98958" stroke-width="9" transform="translate(-20 -7)"/></g>
+<path d="M698 1526C715 1526 731 1526 748 1526C748 1526 750 1533 751 1535C756 1548 755 1552 750 1564C750 1565 747 1564 746 1564C741 1564 735 1564 730 1564C709 1565 689 1564 668 1563C668 1563 668 1554 670 1551C676 1541 689 1533 698 1526Z" fill="#3b3431" stroke="#3b3431" stroke-width="9"/>
+</g>
+<g id="m-tete">
+<clipPath id="m-z4"><path d="M430 800C432 770 432 699 452 677C464 664 501 665 518 665C548 666 578 687 606 696C634 705 665 702 694 701L698 703L706 760L708 805L705 814C699 820 693 825 688 831C684 836 682 842 680 847C669 869 665 883 667 907C668 923 662 928 674 941L690 1000L640 1150L560 1150L500 1100L466 1083L458 1081C444 1086 430 1092 416 1095C385 1101 344 1097 322 1073C312 1062 307 1046 301 1032C294 1013 287 993 295 974C304 954 325 940 341 927C373 900 405 873 434 844Z"/></clipPath><path d="M430 800C432 770 432 699 452 677C464 664 501 665 518 665C548 666 578 687 606 696C634 705 665 702 694 701L698 703L706 760L708 805L705 814C699 820 693 825 688 831C684 836 682 842 680 847C669 869 665 883 667 907C668 923 662 928 674 941L690 1000L640 1150L560 1150L500 1100L466 1083L458 1081C444 1086 430 1092 416 1095C385 1101 344 1097 322 1073C312 1062 307 1046 301 1032C294 1013 287 993 295 974C304 954 325 940 341 927C373 900 405 873 434 844Z" fill="#94724f" stroke="#94724f" stroke-width="9"/><g clip-path="url(#m-z4)"><path d="M430 800C432 770 432 699 452 677C464 664 501 665 518 665C548 666 578 687 606 696C634 705 665 702 694 701L698 703L706 760L708 805L705 814C699 820 693 825 688 831C684 836 682 842 680 847C669 869 665 883 667 907C668 923 662 928 674 941L690 1000L640 1150L560 1150L500 1100L466 1083L458 1081C444 1086 430 1092 416 1095C385 1101 344 1097 322 1073C312 1062 307 1046 301 1032C294 1013 287 993 295 974C304 954 325 940 341 927C373 900 405 873 434 844Z" fill="#b98958" stroke="#b98958" stroke-width="9" transform="translate(-20 -7)"/></g>
+<path d="M292 1003C295 1016 300 1028 305 1041C321 1078 332 1088 372 1096L372 1097C378 1089 387 1080 388 1070C392 1038 347 1014 322 1008C312 1006 302 1006 292 1006Z" fill="#dcc09a" stroke="#dcc09a" stroke-width="9"/>
+<path d="M321 944C299 963 288 977 293 1007L293 1008C300 1007 308 1006 315 1003C330 997 339 977 333 961C331 954 326 949 322 944Z" fill="#5a4640" stroke="#5a4640" stroke-width="9"/>
+<path d="M303 992C306 986 313 974 322 979C324 981 324 983 326 984" stroke="#12222e" stroke-width="5"/>
+<path d="M418 1002C398 1027 371 1046 338 1045C327 1044 316 1042 306 1040" stroke="#7f6549" stroke-width="5"/>
+<path d="M538 1035C544 1018 566 1002 579 989C586 981 590 971 598 964" stroke="#7f6549" stroke-width="5"/>
+</g>
+<g id="m-oreille"><g id="m-oreille-r">
+<path d="M690 762C697 754 703 747 710 740C731 722 763 712 790 714C800 715 810 718 820 720C821 720 819 722 818 723C816 726 814 729 813 732C808 739 803 747 797 753C771 779 741 795 707 807Z" fill="#b98958" stroke="#b98958" stroke-width="9"/>
+<path d="M690 762C697 754 703 747 710 740C731 722 763 712 790 714C800 715 810 718 820 720L808 725C765 749 741 766 703 796Z" fill="#e6cfa8" stroke="#e6cfa8" stroke-width="9"/>
+<path d="M690 762C697 754 703 747 710 740C731 722 763 712 790 714C800 715 810 718 820 720C790 769 761 788 707 807" stroke="#7f6549" stroke-width="5"/>
+<path d="M703 796C741 766 765 749 808 725" stroke="#7f6549" stroke-width="5"/>
+</g></g>
+<g id="m-yeux"><g id="m-yeux-r">
+<path d="M507 729C514 710 526 704 544 701C548 700 552 699 556 700C562 700 578 707 583 705C588 703 585 700 582 698C581 697 579 696 577 695C576 695 575 695 575 695C575 695 579 696 579 696C589 700 583 702 586 708C588 710 590 712 592 713C605 722 610 736 612 751C613 767 607 781 600 795C588 823 571 851 539 858C522 862 510 857 499 845C496 842 492 838 491 834C489 829 490 824 487 819C487 818 486 820 486 820C483 822 481 824 479 825C474 828 469 832 463 834C449 840 427 837 417 824C392 789 407 729 449 714C458 710 481 715 489 721C493 723 497 729 502 731C504 732 505 729 507 729Z" fill="#ffffff" stroke="none"/>
+<path d="M507 729C514 710 526 704 544 701C548 700 550 699 554 699C563 700 572 706 581 706C585 705 587 702 584 699C582 698 580 697 579 696C578 696 574 695 575 695C575 695 579 696 579 696C589 700 583 702 586 708C588 711 592 712 594 714C606 724 612 738 612 753C612 777 596 813 580 832C566 849 538 867 515 858C507 854 500 847 495 841C490 834 490 827 487 819C479 825 471 831 462 835C456 836 451 836 446 836C415 836 408 812 405 786C402 756 421 728 447 715C457 710 478 714 488 720C492 722 496 729 502 731C504 732 505 729 507 729Z" stroke="#5a4640" stroke-width="5"/>
+<g id="m-pupilles" stroke="none"><circle cx="421" cy="806" r="12" fill="#12222e"/><circle cx="510" cy="818" r="12" fill="#12222e"/><circle cx="425" cy="802" r="4" fill="#ffffff"/><circle cx="514" cy="814" r="4" fill="#ffffff"/></g>
+</g></g>
+<clipPath id="m-clip-oeil"><path d="M507 729C514 710 526 704 544 701C548 700 552 699 556 700C562 700 578 707 583 705C588 703 585 700 582 698C581 697 579 696 577 695C576 695 575 695 575 695C575 695 579 696 579 696C589 700 583 702 586 708C588 710 590 712 592 713C605 722 610 736 612 751C613 767 607 781 600 795C588 823 571 851 539 858C522 862 510 857 499 845C496 842 492 838 491 834C489 829 490 824 487 819C487 818 486 820 486 820C483 822 481 824 479 825C474 828 469 832 463 834C449 840 427 837 417 824C392 789 407 729 449 714C458 710 481 715 489 721C493 723 497 729 502 731C504 732 505 729 507 729Z"/></clipPath><g id="m-paupiere" clip-path="url(#m-clip-oeil)" stroke="none"><g id="m-paupiere-r"><rect x="395" y="690" width="230" height="180" fill="#b98958"/><path d="M395 870H625" stroke="#5a4640" stroke-width="7"/></g></g><g id="m-solaires" stroke="none"><ellipse cx="448" cy="784" rx="48" ry="46" fill="#12222e"/><ellipse cx="552" cy="784" rx="64" ry="58" fill="#12222e"/><path d="M606 770L706 796" stroke="#12222e" stroke-width="9"/><path d="M425 760q12-14 28-14M520 752q16-18 38-18" stroke="#5f7180" stroke-width="6"/></g><g id="m-veste">
+<clipPath id="m-z5"><path d="M548 1112C545 1131 541 1150 540 1170C537 1199 538 1229 534 1258C534 1259 537 1258 538 1259C541 1259 545 1260 548 1260C564 1262 580 1265 595 1267C668 1276 724 1266 794 1252C794 1252 793 1246 793 1246C792 1239 791 1232 790 1226C786 1198 778 1172 770 1145L760 1010L640 1010Z"/></clipPath><path d="M548 1112C545 1131 541 1150 540 1170C537 1199 538 1229 534 1258C534 1259 537 1258 538 1259C541 1259 545 1260 548 1260C564 1262 580 1265 595 1267C668 1276 724 1266 794 1252C794 1252 793 1246 793 1246C792 1239 791 1232 790 1226C786 1198 778 1172 770 1145L760 1010L640 1010Z" fill="#29457a" stroke="#29457a" stroke-width="9"/><g clip-path="url(#m-z5)"><path d="M548 1112C545 1131 541 1150 540 1170C537 1199 538 1229 534 1258C534 1259 537 1258 538 1259C541 1259 545 1260 548 1260C564 1262 580 1265 595 1267C668 1276 724 1266 794 1252C794 1252 793 1246 793 1246C792 1239 791 1232 790 1226C786 1198 778 1172 770 1145L760 1010L640 1010Z" fill="#2f4f8f" stroke="#2f4f8f" stroke-width="9" transform="translate(-20 -7)"/></g>
+<path d="M600 1150C586 1197 584 1217 588 1266" stroke="#253f6d" stroke-width="5"/>
+</g>
+<g id="m-manche">
+<clipPath id="m-z6"><path d="M595 1076C599 1075 605 1074 608 1071C612 1066 615 1037 618 1032C629 1016 650 1003 667 995C678 990 691 992 702 991C718 990 735 982 750 988C762 992 783 1018 789 1030C792 1039 795 1052 795 1062C794 1066 794 1071 792 1075C790 1080 786 1084 783 1088C780 1094 779 1101 776 1107C774 1111 771 1113 769 1117C765 1125 761 1134 757 1142L757 1142C735 1142 705 1133 686 1123C682 1121 678 1117 674 1115C668 1112 662 1109 656 1105C646 1097 634 1092 623 1084C619 1080 616 1075 611 1074C605 1072 600 1074 595 1076Z"/></clipPath><path d="M595 1076C599 1075 605 1074 608 1071C612 1066 615 1037 618 1032C629 1016 650 1003 667 995C678 990 691 992 702 991C718 990 735 982 750 988C762 992 783 1018 789 1030C792 1039 795 1052 795 1062C794 1066 794 1071 792 1075C790 1080 786 1084 783 1088C780 1094 779 1101 776 1107C774 1111 771 1113 769 1117C765 1125 761 1134 757 1142L757 1142C735 1142 705 1133 686 1123C682 1121 678 1117 674 1115C668 1112 662 1109 656 1105C646 1097 634 1092 623 1084C619 1080 616 1075 611 1074C605 1072 600 1074 595 1076Z" fill="#29457a" stroke="#29457a" stroke-width="9"/><g clip-path="url(#m-z6)"><path d="M595 1076C599 1075 605 1074 608 1071C612 1066 615 1037 618 1032C629 1016 650 1003 667 995C678 990 691 992 702 991C718 990 735 982 750 988C762 992 783 1018 789 1030C792 1039 795 1052 795 1062C794 1066 794 1071 792 1075C790 1080 786 1084 783 1088C780 1094 779 1101 776 1107C774 1111 771 1113 769 1117C765 1125 761 1134 757 1142L757 1142C735 1142 705 1133 686 1123C682 1121 678 1117 674 1115C668 1112 662 1109 656 1105C646 1097 634 1092 623 1084C619 1080 616 1075 611 1074C605 1072 600 1074 595 1076Z" fill="#2f4f8f" stroke="#2f4f8f" stroke-width="9" transform="translate(-20 -7)"/></g>
+<path d="M595 1076C600 1074 605 1072 611 1074C616 1075 619 1080 623 1084C634 1092 646 1097 656 1105C662 1109 668 1112 674 1115C678 1117 682 1121 686 1123C705 1133 735 1142 757 1142L757 1142C757 1146 758 1150 755 1154C748 1164 717 1162 706 1161C680 1157 659 1144 636 1132C616 1122 613 1131 599 1108C591 1093 592 1093 595 1076Z" fill="#213a6c" stroke="#213a6c" stroke-width="9"/>
+<g id="m-edelweiss" stroke="none" fill="#ffffff"><ellipse cx="704" cy="1207" rx="4" ry="10" transform="rotate(0 704 1217)"/><ellipse cx="704" cy="1207" rx="4" ry="10" transform="rotate(45 704 1217)"/><ellipse cx="704" cy="1207" rx="4" ry="10" transform="rotate(90 704 1217)"/><ellipse cx="704" cy="1207" rx="4" ry="10" transform="rotate(135 704 1217)"/><ellipse cx="704" cy="1207" rx="4" ry="10" transform="rotate(180 704 1217)"/><ellipse cx="704" cy="1207" rx="4" ry="10" transform="rotate(225 704 1217)"/><ellipse cx="704" cy="1207" rx="4" ry="10" transform="rotate(270 704 1217)"/><ellipse cx="704" cy="1207" rx="4" ry="10" transform="rotate(315 704 1217)"/><circle cx="704" cy="1217" r="4" fill="#f2c200"/></g>
+</g>
+<g id="m-flocon-nez" stroke="none"><circle cx="302" cy="948" r="13" fill="#fff"/></g><g id="m-skis">
+<path d="M619 991L613 981L758 900L764 910Z" fill="#12222e" stroke="#12222e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M722 894L735 866L746 869L736 893Z" fill="#12222e" stroke="#12222e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M619 979L613 968L617 955L633 946L648 949L654 959Z" fill="#f2c200" stroke="#f2c200" stroke-width="3" stroke-linejoin="round"/>
+<path d="M645 958L654 942L660 952Z" fill="#12222e" stroke="#12222e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M701 933L694 920L696 904L712 890L730 890L744 901L747 907Z" fill="#f2c200" stroke="#f2c200" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700 929L685 927L690 937Z" fill="#12222e" stroke="#12222e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M620 961L633 954" stroke="#fbe89a" stroke-width="4"/>
+<path d="M701 908L713 898" stroke="#fbe89a" stroke-width="4"/>
+<path d="M667 1003L672 1012L817 931L812 922Z" fill="#12222e" stroke="#12222e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M804 965L834 969L837 958L811 954Z" fill="#12222e" stroke="#12222e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M677 1008L683 1019L696 1023L712 1014L718 999L712 989Z" fill="#f2c200" stroke="#f2c200" stroke-width="3" stroke-linejoin="round"/>
+<path d="M709 998L727 998L721 987Z" fill="#12222e" stroke="#12222e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M759 962L766 976L781 982L801 976L810 960L808 943L805 937Z" fill="#f2c200" stroke="#f2c200" stroke-width="3" stroke-linejoin="round"/>
+<path d="M762 966L756 979L750 970Z" fill="#12222e" stroke="#12222e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M693 1017L705 1010" stroke="#fbe89a" stroke-width="4"/>
+<path d="M780 976L796 971" stroke="#fbe89a" stroke-width="4"/>
+<path d="M204 1338C192 1325 197 1310 201 1295C211 1252 253 1230 288 1208C293 1205 291 1199 295 1195C302 1188 314 1186 323 1184L329 1181C367 1166 400 1142 435 1121C493 1086 552 1051 610 1016C648 993 688 972 728 951C737 946 747 939 757 934C773 924 792 916 808 907C818 902 827 895 837 889C869 869 901 849 932 826L935 829C945 824 955 820 964 815C974 809 984 802 995 797C1013 788 1032 782 1051 775C1092 760 1128 752 1171 755L1171 755C1166 759 1162 763 1157 766C1132 781 1083 795 1053 808C1038 816 1024 823 1008 830C989 839 970 846 951 855C938 861 924 869 911 876C872 896 832 915 792 935C734 964 677 996 621 1030C601 1042 583 1057 562 1068C531 1085 499 1099 468 1117C448 1129 428 1144 408 1155C375 1174 352 1188 321 1209C306 1219 290 1228 276 1239C256 1256 239 1275 226 1298C218 1311 215 1327 204 1338Z" fill="#da291c" stroke="#da291c" stroke-width="9"/>
+<path d="M91 1190C111 1183 134 1190 154 1192C187 1197 240 1200 271 1187C289 1180 313 1168 330 1158C340 1152 349 1145 359 1139C408 1112 458 1086 506 1058C542 1038 577 1017 612 997C639 982 666 968 692 952C730 928 766 901 803 876C808 872 814 870 820 866C846 850 872 832 896 814C905 807 912 798 921 790C938 774 955 758 972 743C993 725 1016 710 1038 694C1052 684 1065 672 1079 662L1079 662C1042 730 970 801 906 846C898 851 889 856 880 861C873 865 866 871 859 876C852 880 844 884 837 889C827 895 818 902 808 907C792 916 773 924 757 934C747 939 738 945 729 950C710 961 689 972 669 982C625 1007 582 1034 538 1060C506 1080 473 1098 440 1118C418 1131 397 1146 374 1159C359 1167 345 1175 329 1181C323 1184 316 1185 310 1187C304 1190 298 1193 292 1196C255 1209 208 1215 168 1214C143 1214 106 1213 91 1190Z" fill="#da291c" stroke="#da291c" stroke-width="9"/>
+<path d="M91 1190C106 1213 143 1214 168 1214C208 1215 255 1209 292 1196C298 1193 304 1190 310 1187C316 1185 323 1184 329 1181C345 1175 359 1167 374 1159C397 1146 418 1131 440 1118C473 1098 506 1080 538 1060C582 1034 625 1007 669 982C689 972 710 961 729 950C738 945 747 939 757 934C773 924 792 916 808 907C818 902 827 895 837 889C844 884 852 880 859 876C866 871 873 865 880 861C889 856 898 851 906 846C970 801 1042 730 1079 662" stroke="#942722" stroke-width="5"/>
+</g>
+<g id="m-barbiche"><g id="m-barbiche-r">
+<path d="M322 1074Q318 1112 336 1150Q352 1118 372 1097Z" fill="#a57d53" stroke="#a57d53" stroke-width="6"/>
+</g></g>
+<g id="m-baton"><path d="M508 1082L840 1440" stroke="#12222e" stroke-width="9"/><circle cx="820" cy="1418" r="16" stroke="#12222e" stroke-width="6"/></g><g id="m-fondue" stroke="none"><rect x="20" y="1300" width="500" height="34" rx="6" fill="#6b4226"/><rect x="50" y="1334" width="22" height="250" fill="#5a3720"/><rect x="460" y="1334" width="22" height="250" fill="#5a3720"/><rect x="262" y="1284" width="150" height="16" fill="#12222e"/><rect x="140" y="1216" width="100" height="16" rx="8" fill="#12222e"/><path d="M228 1195H442L426 1280Q335 1296 244 1280Z" fill="#da291c"/><ellipse cx="335" cy="1195" rx="107" ry="15" fill="#f4d77a"/><g fill="#fff"><rect x="325" y="1218" width="20" height="50"/><rect x="310" y="1233" width="50" height="20"/></g><g id="m-vapeur" fill="#fff"><circle cx="290" cy="1170" r="12"/><circle cx="335" cy="1160" r="15"/><circle cx="380" cy="1172" r="11"/></g></g><g id="m-fourchette"><rect id="m-fil" x="357" y="1062" width="6" height="120" rx="3" fill="#f4d77a" stroke="none"/><path d="M505 1078L372 1052" stroke="#12222e" stroke-width="7"/><rect id="m-pain" x="344" y="1034" width="32" height="32" rx="5" fill="#e6cfa8" stroke="none"/></g><g id="m-bras">
+<clipPath id="m-z7"><path d="M468 1077C471 1072 472 1065 476 1061C479 1057 483 1055 487 1054C501 1051 510 1063 517 1073C518 1074 518 1070 519 1069C520 1066 523 1064 524 1061C526 1052 522 1035 536 1035C561 1037 567 1070 570 1089L595 1076C592 1093 591 1093 599 1108C613 1131 616 1122 636 1132C667 1149 678 1155 714 1162L714 1161C708 1170 702 1181 693 1188C687 1192 680 1194 673 1196C650 1202 640 1201 618 1197C610 1195 602 1193 595 1190C564 1176 521 1144 498 1119C486 1106 476 1092 466 1078Z"/></clipPath><path d="M468 1077C471 1072 472 1065 476 1061C479 1057 483 1055 487 1054C501 1051 510 1063 517 1073C518 1074 518 1070 519 1069C520 1066 523 1064 524 1061C526 1052 522 1035 536 1035C561 1037 567 1070 570 1089L595 1076C592 1093 591 1093 599 1108C613 1131 616 1122 636 1132C667 1149 678 1155 714 1162L714 1161C708 1170 702 1181 693 1188C687 1192 680 1194 673 1196C650 1202 640 1201 618 1197C610 1195 602 1193 595 1190C564 1176 521 1144 498 1119C486 1106 476 1092 466 1078Z" fill="#94724f" stroke="#94724f" stroke-width="9"/><g clip-path="url(#m-z7)"><path d="M468 1077C471 1072 472 1065 476 1061C479 1057 483 1055 487 1054C501 1051 510 1063 517 1073C518 1074 518 1070 519 1069C520 1066 523 1064 524 1061C526 1052 522 1035 536 1035C561 1037 567 1070 570 1089L595 1076C592 1093 591 1093 599 1108C613 1131 616 1122 636 1132C667 1149 678 1155 714 1162L714 1161C708 1170 702 1181 693 1188C687 1192 680 1194 673 1196C650 1202 640 1201 618 1197C610 1195 602 1193 595 1190C564 1176 521 1144 498 1119C486 1106 476 1092 466 1078Z" fill="#b98958" stroke="#b98958" stroke-width="9" transform="translate(-20 -7)"/></g>
+<path d="M468 1077C471 1072 472 1065 476 1061C479 1057 483 1055 487 1054C501 1051 510 1063 517 1073C518 1074 518 1070 519 1069C520 1066 523 1064 524 1061C526 1052 522 1035 536 1035C560 1037 568 1072 570 1091L571 1093C530 1107 506 1105 467 1086Z" fill="#3b3431" stroke="#3b3431" stroke-width="9"/>
+</g>
+<g id="m-gouttes" fill="#c9e0f0" stroke="none"><circle cx="338" cy="1152" r="8"/><circle cx="800" cy="760" r="7"/><circle cx="300" cy="1012" r="7"/><circle cx="200" cy="1345" r="7"/></g><g id="m-devant" stroke="none"><g transform="translate(-1010 0)"><path d="M150 1240Q150 1180 215 1176H330L420 1010H820L930 1176H1000Q1062 1180 1062 1245V1420Q1062 1452 1030 1452H182Q150 1452 150 1420Z" fill="#2a63a6"/><path d="M440 1040H800L880 1176H370Z" fill="#c9e0f0"/><rect class="stop" x="1036" y="1250" width="26" height="44" rx="6" fill="#ff3b2e"/><rect x="150" y="1250" width="30" height="44" rx="8" fill="#f2c200"/><g class="roue"><circle cx="340" cy="1452" r="84" fill="#12222e"/><circle cx="340" cy="1452" r="36" fill="#87939d"/><path d="M340 1376V1528M264 1452H416" stroke="#87939d" stroke-width="9"/></g><g class="roue"><circle cx="880" cy="1452" r="84" fill="#12222e"/><circle cx="880" cy="1452" r="36" fill="#87939d"/><path d="M880 1376V1528M804 1452H956" stroke="#87939d" stroke-width="9"/></g><g id="m-gaz" fill="#fff"><circle cx="1080" cy="1440" r="16"/><circle cx="1080" cy="1440" r="16"/><circle cx="1080" cy="1440" r="16"/></g></g></g><g id="m-derriere" stroke="none"><g transform="translate(1010 0)"><path d="M150 1240Q150 1180 215 1176H330L420 1010H820L930 1176H1000Q1062 1180 1062 1245V1420Q1062 1452 1030 1452H182Q150 1452 150 1420Z" fill="#87939d"/><path d="M440 1040H800L880 1176H370Z" fill="#c9e0f0"/><rect class="stop" x="1036" y="1250" width="26" height="44" rx="6" fill="#ff3b2e"/><rect x="150" y="1250" width="30" height="44" rx="8" fill="#f2c200"/><g class="roue"><circle cx="340" cy="1452" r="84" fill="#12222e"/><circle cx="340" cy="1452" r="36" fill="#87939d"/><path d="M340 1376V1528M264 1452H416" stroke="#87939d" stroke-width="9"/></g><g class="roue"><circle cx="880" cy="1452" r="84" fill="#12222e"/><circle cx="880" cy="1452" r="36" fill="#87939d"/><path d="M880 1376V1528M804 1452H956" stroke="#87939d" stroke-width="9"/></g></g></g><g id="m-auto" stroke="none"><path d="M150 1240Q150 1180 215 1176H1000Q1062 1180 1062 1245V1420Q1062 1452 1030 1452H182Q150 1452 150 1420Z" fill="#f3eee6"/><path d="M318 1020L352 1176H330L296 1020Z" fill="#c9e0f0"/><rect x="150" y="1300" width="912" height="14" fill="#d9d2c5"/><rect x="150" y="1250" width="34" height="44" rx="8" fill="#f2c200"/><rect x="1036" y="1250" width="26" height="44" rx="6" fill="#da291c"/><path d="M600 1190V1440" stroke="#bdb5a6" stroke-width="5"/><rect x="630" y="1262" width="60" height="12" rx="6" fill="#12222e"/><g class="roue"><circle cx="340" cy="1452" r="84" fill="#12222e"/><circle cx="340" cy="1452" r="36" fill="#87939d"/><path d="M340 1376V1528M264 1452H416" stroke="#87939d" stroke-width="9"/></g><g class="roue"><circle cx="880" cy="1452" r="84" fill="#12222e"/><circle cx="880" cy="1452" r="36" fill="#87939d"/><path d="M880 1376V1528M804 1452H956" stroke="#87939d" stroke-width="9"/></g></g><g id="m-klaxon" stroke="#f2c200" stroke-width="12"><path d="M120 1200L60 1170M112 1250H40M120 1300L60 1330"/></g><g id="m-soupir" fill="#fff" stroke="none"><circle cx="280" cy="1040" r="14"/><circle cx="250" cy="1052" r="9"/></g><g id="m-bulle" stroke="none"><g id="m-bulle-tremble"><path d="M-250 250Q-250 170 -170 170H330Q410 170 410 250V470Q410 550 330 550H250L330 690L130 550H-170Q-250 550 -250 470Z" fill="#fff"/><path d="M-150 400q0-70 60-70q50 0 50 44q0 36-36 36q-28 0-28-24q0-18 18-18M-170 440q60 50 150 6" stroke="#12222e" stroke-width="20" fill="none"/><path d="M110 230L20 380H80L40 500L170 330H104L150 230Z" fill="#da291c"/><rect x="262" y="240" width="46" height="170" rx="20" fill="#12222e"/><circle cx="285" cy="466" r="27" fill="#12222e"/></g></g></g><g id="m-face" stroke="none"><ellipse cx="650" cy="1580" rx="200" ry="14" fill="#12222e" opacity=".16"/><g id="m-gerbe-g" fill="#ffffff"><circle cx="470" cy="1556" r="30"/><circle cx="436" cy="1530" r="22"/><circle cx="404" cy="1552" r="26"/><circle cx="418" cy="1500" r="15"/><circle cx="374" cy="1522" r="17"/><circle cx="450" cy="1494" r="12"/><circle cx="352" cy="1486" r="10"/></g><g id="m-gerbe-d" fill="#ffffff"><circle cx="830" cy="1556" r="30"/><circle cx="864" cy="1530" r="22"/><circle cx="896" cy="1552" r="26"/><circle cx="882" cy="1500" r="15"/><circle cx="926" cy="1522" r="17"/><circle cx="850" cy="1494" r="12"/><circle cx="948" cy="1486" r="10"/></g><g id="m-face-batons"><path d="M454 1176L352 1486" stroke="#12222e" stroke-width="9" fill="none"/><circle cx="360" cy="1462" r="17" stroke="#12222e" stroke-width="6" fill="none"/><g transform="translate(1300 0) scale(-1 1)"><path d="M454 1176L352 1486" stroke="#12222e" stroke-width="9" fill="none"/><circle cx="360" cy="1462" r="17" stroke="#12222e" stroke-width="6" fill="none"/></g></g><g id="m-face-skis"><path d="M530 1462L516 1544Q562 1592 608 1544L594 1462Z" fill="#da291c"/><path d="M516 1544Q562 1592 608 1544Q562 1562 516 1544Z" fill="#b82218"/><rect x="520" y="1470" width="84" height="18" rx="5" fill="#f2c200"/><rect x="540" y="1488" width="44" height="12" rx="4" fill="#12222e"/><g transform="translate(1300 0) scale(-1 1)"><path d="M530 1462L516 1544Q562 1592 608 1544L594 1462Z" fill="#c9261a"/><path d="M516 1544Q562 1592 608 1544Q562 1562 516 1544Z" fill="#a81e15"/><rect x="520" y="1470" width="84" height="18" rx="5" fill="#f2c200"/><rect x="540" y="1488" width="44" height="12" rx="4" fill="#12222e"/></g></g><g id="m-face-jambes"><path d="M600 1255L548 1368L562 1452" stroke="#b98958" stroke-width="82" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="522" y="1430" width="80" height="50" rx="12" fill="#3b3431"/><g transform="translate(1300 0) scale(-1 1)"><path d="M600 1255L548 1368L562 1452" stroke="#a57d53" stroke-width="82" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="522" y="1430" width="80" height="50" rx="12" fill="#3b3431"/></g></g><g id="m-face-haut"><path d="M472 1112L454 1170" stroke="#b98958" stroke-width="46" stroke-linecap="round" fill="none"/><circle cx="453" cy="1180" r="27" fill="#3b3431"/><ellipse cx="496" cy="1062" rx="64" ry="82" transform="rotate(16 496 1062)" fill="#2f4f8f"/><g transform="translate(1300 0) scale(-1 1)"><path d="M472 1112L454 1170" stroke="#a57d53" stroke-width="46" stroke-linecap="round" fill="none"/><circle cx="453" cy="1180" r="27" fill="#3b3431"/><ellipse cx="496" cy="1062" rx="64" ry="82" transform="rotate(16 496 1062)" fill="#29457a"/></g><path d="M508 1050Q512 975 590 962H710Q788 975 792 1050L772 1262Q650 1300 528 1262Z" fill="#2f4f8f"/><path d="M700 962H710Q788 975 792 1050L772 1262Q735 1275 700 1281Z" fill="#29457a"/><path d="M604 962L650 1052L696 962Z" fill="#f3eee6"/><path d="M650 1052V1286" stroke="#29457a" stroke-width="7" fill="none"/><path d="M604 962L650 1052" stroke="#f2c200" stroke-width="9" fill="none"/><path d="M696 962L650 1052" stroke="#f2c200" stroke-width="9" fill="none"/><polygon points="580,1080 586,1099 606,1095 593,1110 606,1125 586,1121 580,1140 574,1121 554,1125 567,1110 554,1095 574,1099" fill="#ffffff"/><circle cx="580" cy="1110" r="8" fill="#f2c200"/><g id="m-face-tete"><g transform="translate(650 968) scale(1) translate(-650 -968)"><path d="M642 694L633 660L624 626L613 593L601 561L588 530L573 500L557 472L539 444L519 418L498 394L474 372L449 351L423 332L394 315L390 321L414 343L435 366L454 390L470 415L484 441L496 468L506 495L514 524L521 553L526 582L530 612L532 643L534 674L534 706Z" fill="#c4b798"/><path d="M633 660L534 674M613 593L530 612M588 530L521 553M557 472L506 495M519 418L484 441M474 372L454 390" stroke="#95907c" stroke-width="7" fill="none"/><g transform="translate(1300 0) scale(-1 1)"><path d="M642 694L633 660L624 626L613 593L601 561L588 530L573 500L557 472L539 444L519 418L498 394L474 372L449 351L423 332L394 315L390 321L414 343L435 366L454 390L470 415L484 441L496 468L506 495L514 524L521 553L526 582L530 612L532 643L534 674L534 706Z" fill="#b0a68c"/><path d="M633 660L534 674M613 593L530 612M588 530L521 553M557 472L506 495M519 418L484 441M474 372L454 390" stroke="#95907c" stroke-width="7" fill="none"/></g><path d="M548 742Q470 676 414 716Q450 782 550 776Z" fill="#b98958"/><path d="M532 748Q476 708 440 724Q470 762 534 764Z" fill="#94724f"/><g transform="translate(1300 0) scale(-1 1)"><path d="M548 742Q470 676 414 716Q450 782 550 776Z" fill="#a57d53"/><path d="M532 748Q476 708 440 724Q470 762 534 764Z" fill="#94724f"/></g><path d="M626 956L650 1044L674 956Z" fill="#5a4640"/><path d="M522 728Q522 650 650 644Q778 650 778 728L748 884Q738 972 650 976Q562 972 552 884Z" fill="#b98958"/><path d="M700 648Q778 662 778 728L748 884Q742 946 700 966Z" fill="#a57d53"/><ellipse cx="650" cy="908" rx="80" ry="60" fill="#e6cfa8"/><path d="M612 872Q650 856 688 872Q684 908 650 916Q616 908 612 872Z" fill="#3b3431"/><path d="M618 940Q650 960 682 940" stroke="#5a4640" stroke-width="7" stroke-linecap="round" fill="none"/><ellipse cx="600" cy="770" rx="46" ry="52" fill="#ffffff"/><ellipse cx="700" cy="770" rx="46" ry="52" fill="#ffffff"/><circle cx="612" cy="782" r="11" fill="#12222e"/><circle cx="688" cy="782" r="11" fill="#12222e"/><g id="m-face-solaires"><ellipse cx="598" cy="772" rx="56" ry="54" fill="#12222e"/><ellipse cx="702" cy="772" rx="56" ry="54" fill="#12222e"/><path d="M545 760L520 744M755 760L780 744" stroke="#12222e" stroke-width="9" fill="none"/><path d="M566 752q10-16 28-18M670 752q10-16 28-18" stroke="#5f7180" stroke-width="6" stroke-linecap="round" fill="none"/></g></g></g></g></g>
+</svg></template>
+
+</body>
+</html>
